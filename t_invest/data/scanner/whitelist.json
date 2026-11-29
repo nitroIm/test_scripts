@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "collected_at": "2026-11-28T06:29:29.045597+00:00",
-    "period_start": "2026-11-18T06:29:29.045597+00:00",
-    "period_end": "2026-11-28T06:29:29.045597+00:00",
+    "collected_at": "2026-11-29T06:29:14.911422+00:00",
+    "period_start": "2026-11-19T06:29:14.911422+00:00",
+    "period_end": "2026-11-29T06:29:14.911422+00:00",
     "candles_days": 10,
     "min_turnover_rub": 50000000,
     "max_spread_percent": 0.5,
-    "total_found": 54,
-    "total_skipped": 1855,
+    "total_found": 58,
+    "total_skipped": 1851,
     "api_errors": 0,
     "version": "1.1"
   },
@@ -22,13 +22,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 806.8,
-      "avg_daily_turnover_rub": 1086560952.68,
+      "avg_daily_turnover_rub": 1116770534.09,
       "spread_pct": 0.0255,
-      "avg_daily_range_pct": 4.11,
+      "avg_daily_range_pct": 4.27,
       "volatility_tag": "MID_VOL",
       "trend": "DOWN",
       "is_new": false,
-      "updated_at": "2026-11-28T06:20:53.609310+00:00"
+      "updated_at": "2026-11-29T06:20:50.692077+00:00"
     },
     {
       "ticker": "VKCO",
@@ -40,13 +40,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 211.4,
-      "avg_daily_turnover_rub": 2746951745.52,
-      "spread_pct": 0.1661,
-      "avg_daily_range_pct": 5.69,
+      "avg_daily_turnover_rub": 2913012772.91,
+      "spread_pct": 0.0237,
+      "avg_daily_range_pct": 5.96,
       "volatility_tag": "HIGH_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:20:55.281291+00:00"
+      "updated_at": "2026-11-29T06:20:52.240268+00:00"
     },
     {
       "ticker": "ALRS",
@@ -58,13 +58,13 @@
       "sell_available": true,
       "lot": 10,
       "last_price": 21.92,
-      "avg_daily_turnover_rub": 124990559.35,
-      "spread_pct": 0.2281,
-      "avg_daily_range_pct": 3.96,
+      "avg_daily_turnover_rub": 115205850.83,
+      "spread_pct": 0.0457,
+      "avg_daily_range_pct": 4.07,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:21:10.905823+00:00"
+      "updated_at": "2026-11-29T06:21:07.597397+00:00"
     },
     {
       "ticker": "TRNFP",
@@ -76,13 +76,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 1036.0,
-      "avg_daily_turnover_rub": 604479973.42,
-      "spread_pct": 0.0579,
+      "avg_daily_turnover_rub": 616433377.31,
+      "spread_pct": 0.1547,
       "avg_daily_range_pct": 1.7,
       "volatility_tag": "LOW_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:21:18.981424+00:00"
+      "updated_at": "2026-11-29T06:21:15.449998+00:00"
     },
     {
       "ticker": "RAGR",
@@ -94,13 +94,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 66.38,
-      "avg_daily_turnover_rub": 245598297.35,
-      "spread_pct": 0.1805,
-      "avg_daily_range_pct": 4.27,
+      "avg_daily_turnover_rub": 250347489.82,
+      "spread_pct": 0.0603,
+      "avg_daily_range_pct": 4.46,
       "volatility_tag": "MID_VOL",
       "trend": "DOWN",
       "is_new": false,
-      "updated_at": "2026-11-28T06:21:26.639335+00:00"
+      "updated_at": "2026-11-29T06:21:23.002866+00:00"
     },
     {
       "ticker": "SNGSP",
@@ -112,13 +112,13 @@
       "sell_available": true,
       "lot": 10,
       "last_price": 41.745,
-      "avg_daily_turnover_rub": 64558171.75,
-      "spread_pct": 0.3964,
-      "avg_daily_range_pct": 2.34,
+      "avg_daily_turnover_rub": 64926883.36,
+      "spread_pct": 0.2283,
+      "avg_daily_range_pct": 2.49,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:21:31.545514+00:00"
+      "updated_at": "2026-11-29T06:21:27.788096+00:00"
     },
     {
       "ticker": "ENPG",
@@ -130,13 +130,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 299.95,
-      "avg_daily_turnover_rub": 150568571.01,
-      "spread_pct": 0.0499,
-      "avg_daily_range_pct": 4.62,
+      "avg_daily_turnover_rub": 156289141.04,
+      "spread_pct": 0.266,
+      "avg_daily_range_pct": 4.75,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:21:51.826750+00:00"
+      "updated_at": "2026-11-29T06:21:47.767112+00:00"
     },
     {
       "ticker": "T",
@@ -148,13 +148,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 285.02,
-      "avg_daily_turnover_rub": 4299505601.07,
-      "spread_pct": 0.021,
-      "avg_daily_range_pct": 2.4,
+      "avg_daily_turnover_rub": 4162479440.61,
+      "spread_pct": 0.014,
+      "avg_daily_range_pct": 2.45,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:21:54.232846+00:00"
+      "updated_at": "2026-11-29T06:21:50.050230+00:00"
     },
     {
       "ticker": "GMKN",
@@ -166,13 +166,13 @@
       "sell_available": true,
       "lot": 10,
       "last_price": 109.72,
-      "avg_daily_turnover_rub": 206714601.08,
-      "spread_pct": 0.0182,
+      "avg_daily_turnover_rub": 203636629.74,
+      "spread_pct": 0.1278,
       "avg_daily_range_pct": 3.33,
       "volatility_tag": "MID_VOL",
       "trend": "DOWN",
       "is_new": false,
-      "updated_at": "2026-11-28T06:22:35.817878+00:00"
+      "updated_at": "2026-11-29T06:22:30.938953+00:00"
     },
     {
       "ticker": "PLZL",
@@ -184,13 +184,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 1016.4,
-      "avg_daily_turnover_rub": 1965085178.6,
-      "spread_pct": 0.1576,
-      "avg_daily_range_pct": 3.93,
+      "avg_daily_turnover_rub": 1973735853.33,
+      "spread_pct": 0.0393,
+      "avg_daily_range_pct": 4.03,
       "volatility_tag": "MID_VOL",
       "trend": "DOWN",
       "is_new": false,
-      "updated_at": "2026-11-28T06:22:43.425589+00:00"
+      "updated_at": "2026-11-29T06:22:38.053513+00:00"
     },
     {
       "ticker": "LEAS",
@@ -202,13 +202,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 681.7,
-      "avg_daily_turnover_rub": 139789500.17,
-      "spread_pct": 0.088,
-      "avg_daily_range_pct": 3.23,
+      "avg_daily_turnover_rub": 61722644.24,
+      "spread_pct": 0.3821,
+      "avg_daily_range_pct": 2.5,
       "volatility_tag": "MID_VOL",
       "trend": "DOWN",
       "is_new": false,
-      "updated_at": "2026-11-28T06:22:45.324141+00:00"
+      "updated_at": "2026-11-29T06:22:39.828032+00:00"
     },
     {
       "ticker": "OZON",
@@ -220,13 +220,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 3517.0,
-      "avg_daily_turnover_rub": 2874699292.55,
-      "spread_pct": 0.1136,
-      "avg_daily_range_pct": 3.54,
+      "avg_daily_turnover_rub": 2976035201.83,
+      "spread_pct": 0.0142,
+      "avg_daily_range_pct": 3.69,
       "volatility_tag": "MID_VOL",
       "trend": "DOWN",
       "is_new": false,
-      "updated_at": "2026-11-28T06:22:53.983413+00:00"
+      "updated_at": "2026-11-29T06:22:48.367653+00:00"
     },
     {
       "ticker": "DATA",
@@ -238,13 +238,31 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 98.68,
-      "avg_daily_turnover_rub": 110707593.49,
-      "spread_pct": 0.3642,
-      "avg_daily_range_pct": 4.1,
+      "avg_daily_turnover_rub": 110641550.14,
+      "spread_pct": 0.1219,
+      "avg_daily_range_pct": 4.15,
       "volatility_tag": "MID_VOL",
       "trend": "DOWN",
       "is_new": false,
-      "updated_at": "2026-11-28T06:22:56.830060+00:00"
+      "updated_at": "2026-11-29T06:22:51.036772+00:00"
+    },
+    {
+      "ticker": "BANEP",
+      "figi": "BBG004S686N0",
+      "name": "Башнефть - привилегированные акции",
+      "trade_method": "API",
+      "api_trade_available": true,
+      "buy_available": true,
+      "sell_available": true,
+      "lot": 1,
+      "last_price": 757.0,
+      "avg_daily_turnover_rub": 50691042.39,
+      "spread_pct": 0.3298,
+      "avg_daily_range_pct": 3.19,
+      "volatility_tag": "MID_VOL",
+      "trend": "SIDEWAYS",
+      "is_new": true,
+      "updated_at": "2026-11-29T06:23:06.707733+00:00"
     },
     {
       "ticker": "FLOT",
@@ -256,13 +274,13 @@
       "sell_available": true,
       "lot": 10,
       "last_price": 79.0,
-      "avg_daily_turnover_rub": 52988001.53,
-      "spread_pct": 0.1772,
-      "avg_daily_range_pct": 3.92,
+      "avg_daily_turnover_rub": 51200860.04,
+      "spread_pct": 0.0507,
+      "avg_daily_range_pct": 4.09,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:23:15.146816+00:00"
+      "updated_at": "2026-11-29T06:23:08.990387+00:00"
     },
     {
       "ticker": "MTSS",
@@ -274,13 +292,13 @@
       "sell_available": true,
       "lot": 10,
       "last_price": 171.6,
-      "avg_daily_turnover_rub": 65868847.97,
-      "spread_pct": 0.117,
-      "avg_daily_range_pct": 2.38,
+      "avg_daily_turnover_rub": 69464169.59,
+      "spread_pct": 0.2628,
+      "avg_daily_range_pct": 2.48,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:23:22.754859+00:00"
+      "updated_at": "2026-11-29T06:23:16.415406+00:00"
     },
     {
       "ticker": "X5",
@@ -292,13 +310,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 2366.5,
-      "avg_daily_turnover_rub": 986001834.85,
-      "spread_pct": 0.127,
-      "avg_daily_range_pct": 2.48,
+      "avg_daily_turnover_rub": 988840751.78,
+      "spread_pct": 0.169,
+      "avg_daily_range_pct": 2.49,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:23:36.264220+00:00"
+      "updated_at": "2026-11-29T06:23:29.487882+00:00"
     },
     {
       "ticker": "NVTK",
@@ -310,13 +328,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 1017.8,
-      "avg_daily_turnover_rub": 2574264304.66,
-      "spread_pct": 0.1376,
-      "avg_daily_range_pct": 3.48,
+      "avg_daily_turnover_rub": 2596185701.89,
+      "spread_pct": 0.0098,
+      "avg_daily_range_pct": 3.55,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:23:37.666094+00:00"
+      "updated_at": "2026-11-29T06:23:30.766797+00:00"
     },
     {
       "ticker": "CHMF",
@@ -328,13 +346,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 635.4,
-      "avg_daily_turnover_rub": 770850471.4,
-      "spread_pct": 0.0628,
-      "avg_daily_range_pct": 3.59,
+      "avg_daily_turnover_rub": 796326409.16,
+      "spread_pct": 0.0942,
+      "avg_daily_range_pct": 3.81,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:23:54.177682+00:00"
+      "updated_at": "2026-11-29T06:23:47.120960+00:00"
     },
     {
       "ticker": "AFLT",
@@ -346,13 +364,13 @@
       "sell_available": true,
       "lot": 10,
       "last_price": 34.21,
-      "avg_daily_turnover_rub": 76529182.26,
-      "spread_pct": 0.0876,
-      "avg_daily_range_pct": 4.03,
+      "avg_daily_turnover_rub": 76944931.07,
+      "spread_pct": 0.1468,
+      "avg_daily_range_pct": 4.1,
       "volatility_tag": "MID_VOL",
       "trend": "DOWN",
       "is_new": false,
-      "updated_at": "2026-11-28T06:24:14.947264+00:00"
+      "updated_at": "2026-11-29T06:24:07.364515+00:00"
     },
     {
       "ticker": "MVID",
@@ -364,13 +382,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 46.0,
-      "avg_daily_turnover_rub": 61872883.45,
-      "spread_pct": 0.325,
-      "avg_daily_range_pct": 6.59,
+      "avg_daily_turnover_rub": 62975671.94,
+      "spread_pct": 0.108,
+      "avg_daily_range_pct": 6.69,
       "volatility_tag": "HIGH_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:24:21.141305+00:00"
+      "updated_at": "2026-11-29T06:24:13.422910+00:00"
     },
     {
       "ticker": "IVAT",
@@ -382,13 +400,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 59.3,
-      "avg_daily_turnover_rub": 62508518.66,
-      "spread_pct": 0.2525,
-      "avg_daily_range_pct": 5.9,
+      "avg_daily_turnover_rub": 55759207.61,
+      "spread_pct": 0.2523,
+      "avg_daily_range_pct": 6.06,
       "volatility_tag": "HIGH_VOL",
       "trend": "DOWN",
       "is_new": false,
-      "updated_at": "2026-11-28T06:24:28.547531+00:00"
+      "updated_at": "2026-11-29T06:24:20.709382+00:00"
     },
     {
       "ticker": "ASTR",
@@ -400,13 +418,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 203.4,
-      "avg_daily_turnover_rub": 183790544.8,
-      "spread_pct": 0.1478,
-      "avg_daily_range_pct": 4.51,
+      "avg_daily_turnover_rub": 190142337.26,
+      "spread_pct": 0.0246,
+      "avg_daily_range_pct": 4.68,
       "volatility_tag": "MID_VOL",
       "trend": "DOWN",
       "is_new": false,
-      "updated_at": "2026-11-28T06:24:30.196546+00:00"
+      "updated_at": "2026-11-29T06:24:22.267313+00:00"
     },
     {
       "ticker": "BELU",
@@ -418,13 +436,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 277.6,
-      "avg_daily_turnover_rub": 229734863.66,
-      "spread_pct": 0.2161,
-      "avg_daily_range_pct": 4.91,
-      "volatility_tag": "MID_VOL",
+      "avg_daily_turnover_rub": 218381878.29,
+      "spread_pct": 0.072,
+      "avg_daily_range_pct": 5.14,
+      "volatility_tag": "HIGH_VOL",
       "trend": "DOWN",
       "is_new": false,
-      "updated_at": "2026-11-28T06:24:39.679258+00:00"
+      "updated_at": "2026-11-29T06:24:31.383900+00:00"
     },
     {
       "ticker": "FESH",
@@ -436,13 +454,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 70.41,
-      "avg_daily_turnover_rub": 110891449.74,
-      "spread_pct": 0.2568,
-      "avg_daily_range_pct": 4.18,
+      "avg_daily_turnover_rub": 110851715.53,
+      "spread_pct": 0.0718,
+      "avg_daily_range_pct": 4.14,
       "volatility_tag": "MID_VOL",
       "trend": "UP",
       "is_new": false,
-      "updated_at": "2026-11-28T06:24:41.327901+00:00"
+      "updated_at": "2026-11-29T06:24:32.925910+00:00"
     },
     {
       "ticker": "MGNT",
@@ -454,13 +472,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 1780.5,
-      "avg_daily_turnover_rub": 892401311.45,
-      "spread_pct": 0.1969,
-      "avg_daily_range_pct": 4.79,
+      "avg_daily_turnover_rub": 915374296.72,
+      "spread_pct": 0.0845,
+      "avg_daily_range_pct": 4.95,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:25:08.665849+00:00"
+      "updated_at": "2026-11-29T06:24:59.544418+00:00"
     },
     {
       "ticker": "WUSH",
@@ -472,13 +490,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 35.22,
-      "avg_daily_turnover_rub": 152377060.73,
-      "spread_pct": 0.17,
-      "avg_daily_range_pct": 5.73,
+      "avg_daily_turnover_rub": 127010040.92,
+      "spread_pct": 0.1702,
+      "avg_daily_range_pct": 5.61,
       "volatility_tag": "HIGH_VOL",
       "trend": "DOWN",
       "is_new": false,
-      "updated_at": "2026-11-28T06:25:12.572120+00:00"
+      "updated_at": "2026-11-29T06:25:03.326145+00:00"
     },
     {
       "ticker": "RUAL",
@@ -490,13 +508,13 @@
       "sell_available": true,
       "lot": 10,
       "last_price": 22.405,
-      "avg_daily_turnover_rub": 55334928.02,
-      "spread_pct": 0.1339,
-      "avg_daily_range_pct": 4.1,
+      "avg_daily_turnover_rub": 57155278.92,
+      "spread_pct": 0.0446,
+      "avg_daily_range_pct": 4.34,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:25:21.131237+00:00"
+      "updated_at": "2026-11-29T06:25:11.639661+00:00"
     },
     {
       "ticker": "TATN",
@@ -508,13 +526,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 561.9,
-      "avg_daily_turnover_rub": 1542449860.34,
-      "spread_pct": 0.1426,
-      "avg_daily_range_pct": 3.19,
+      "avg_daily_turnover_rub": 1516703266.86,
+      "spread_pct": 0.0178,
+      "avg_daily_range_pct": 3.12,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:25:30.385414+00:00"
+      "updated_at": "2026-11-29T06:25:20.731214+00:00"
     },
     {
       "ticker": "PRMD",
@@ -526,13 +544,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 452.0,
-      "avg_daily_turnover_rub": 125603716.69,
-      "spread_pct": 0.2201,
-      "avg_daily_range_pct": 3.77,
+      "avg_daily_turnover_rub": 131813917.21,
+      "spread_pct": 0.1973,
+      "avg_daily_range_pct": 3.82,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:25:35.439797+00:00"
+      "updated_at": "2026-11-29T06:25:25.543440+00:00"
     },
     {
       "ticker": "DOMRF",
@@ -544,13 +562,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 2194.1,
-      "avg_daily_turnover_rub": 405969126.35,
-      "spread_pct": 0.3108,
-      "avg_daily_range_pct": 2.39,
+      "avg_daily_turnover_rub": 413377064.46,
+      "spread_pct": 0.2142,
+      "avg_daily_range_pct": 2.45,
       "volatility_tag": "MID_VOL",
       "trend": "UP",
       "is_new": false,
-      "updated_at": "2026-11-28T06:25:37.593544+00:00"
+      "updated_at": "2026-11-29T06:25:27.571044+00:00"
     },
     {
       "ticker": "UWGN",
@@ -562,13 +580,31 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 20.28,
-      "avg_daily_turnover_rub": 84691269.73,
-      "spread_pct": 0.0989,
-      "avg_daily_range_pct": 6.55,
+      "avg_daily_turnover_rub": 89054319.35,
+      "spread_pct": 0.2959,
+      "avg_daily_range_pct": 6.83,
       "volatility_tag": "HIGH_VOL",
       "trend": "DOWN",
       "is_new": false,
-      "updated_at": "2026-11-28T06:25:45.752009+00:00"
+      "updated_at": "2026-11-29T06:25:35.609875+00:00"
+    },
+    {
+      "ticker": "MBNK",
+      "figi": "TCS00A0JRH43",
+      "name": "МТС-Банк",
+      "trade_method": "API",
+      "api_trade_available": true,
+      "buy_available": true,
+      "sell_available": true,
+      "lot": 1,
+      "last_price": 932.0,
+      "avg_daily_turnover_rub": 51402535.39,
+      "spread_pct": 0.2697,
+      "avg_daily_range_pct": 3.25,
+      "volatility_tag": "MID_VOL",
+      "trend": "SIDEWAYS",
+      "is_new": true,
+      "updated_at": "2026-11-29T06:25:42.419092+00:00"
     },
     {
       "ticker": "MOEX",
@@ -580,13 +616,13 @@
       "sell_available": true,
       "lot": 10,
       "last_price": 161.9,
-      "avg_daily_turnover_rub": 65563940.85,
-      "spread_pct": 0.0371,
-      "avg_daily_range_pct": 2.53,
+      "avg_daily_turnover_rub": 68026024.52,
+      "spread_pct": 0.2111,
+      "avg_daily_range_pct": 2.64,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:25:54.204143+00:00"
+      "updated_at": "2026-11-29T06:25:43.706298+00:00"
     },
     {
       "ticker": "ROSN",
@@ -598,13 +634,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 335.0,
-      "avg_daily_turnover_rub": 1929228049.52,
-      "spread_pct": 0.0745,
-      "avg_daily_range_pct": 2.95,
+      "avg_daily_turnover_rub": 2011443511.49,
+      "spread_pct": 0.0149,
+      "avg_daily_range_pct": 3.05,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:26:03.117119+00:00"
+      "updated_at": "2026-11-29T06:25:52.495194+00:00"
     },
     {
       "ticker": "VSEH",
@@ -616,13 +652,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 87.13,
-      "avg_daily_turnover_rub": 150276379.63,
-      "spread_pct": 0.183,
-      "avg_daily_range_pct": 3.63,
+      "avg_daily_turnover_rub": 153745907.29,
+      "spread_pct": 0.1256,
+      "avg_daily_range_pct": 3.69,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:26:15.226870+00:00"
+      "updated_at": "2026-11-29T06:26:04.423110+00:00"
     },
     {
       "ticker": "HEAD",
@@ -634,13 +670,31 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 2660.0,
-      "avg_daily_turnover_rub": 257147606.4,
-      "spread_pct": 0.3004,
-      "avg_daily_range_pct": 2.37,
+      "avg_daily_turnover_rub": 265238618.67,
+      "spread_pct": 0.0377,
+      "avg_daily_range_pct": 2.48,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:26:23.977171+00:00"
+      "updated_at": "2026-11-29T06:26:13.013059+00:00"
+    },
+    {
+      "ticker": "ETLN",
+      "figi": "TCS50A10C1L6",
+      "name": "Эталон Груп",
+      "trade_method": "API",
+      "api_trade_available": true,
+      "buy_available": true,
+      "sell_available": true,
+      "lot": 1,
+      "last_price": 22.56,
+      "avg_daily_turnover_rub": 50808788.95,
+      "spread_pct": 0.3613,
+      "avg_daily_range_pct": 7.61,
+      "volatility_tag": "HIGH_VOL",
+      "trend": "UP",
+      "is_new": true,
+      "updated_at": "2026-11-29T06:26:13.545858+00:00"
     },
     {
       "ticker": "SMLT",
@@ -652,13 +706,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 296.9,
-      "avg_daily_turnover_rub": 3059045655.25,
-      "spread_pct": 0.1013,
-      "avg_daily_range_pct": 8.11,
+      "avg_daily_turnover_rub": 3272015416.57,
+      "spread_pct": 0.0676,
+      "avg_daily_range_pct": 8.53,
       "volatility_tag": "HIGH_VOL",
       "trend": "UP",
       "is_new": false,
-      "updated_at": "2026-11-28T06:26:26.577888+00:00"
+      "updated_at": "2026-11-29T06:26:15.575307+00:00"
     },
     {
       "ticker": "SBER",
@@ -670,13 +724,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 288.6,
-      "avg_daily_turnover_rub": 5044426982.4,
-      "spread_pct": 0.1523,
-      "avg_daily_range_pct": 1.75,
+      "avg_daily_turnover_rub": 5166339871.87,
+      "spread_pct": 0.0901,
+      "avg_daily_range_pct": 1.8,
       "volatility_tag": "LOW_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:26:28.980290+00:00"
+      "updated_at": "2026-11-29T06:26:17.856062+00:00"
     },
     {
       "ticker": "GAZP",
@@ -688,13 +742,13 @@
       "sell_available": true,
       "lot": 10,
       "last_price": 104.03,
-      "avg_daily_turnover_rub": 917073490.83,
-      "spread_pct": 0.2307,
-      "avg_daily_range_pct": 3.95,
+      "avg_daily_turnover_rub": 902841803.3,
+      "spread_pct": 0.0865,
+      "avg_daily_range_pct": 3.97,
       "volatility_tag": "MID_VOL",
       "trend": "DOWN",
       "is_new": false,
-      "updated_at": "2026-11-28T06:26:38.646286+00:00"
+      "updated_at": "2026-11-29T06:26:27.398198+00:00"
     },
     {
       "ticker": "POSI",
@@ -706,13 +760,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 1314.4,
-      "avg_daily_turnover_rub": 813090337.1,
-      "spread_pct": 0.2139,
-      "avg_daily_range_pct": 4.23,
+      "avg_daily_turnover_rub": 863134700.73,
+      "spread_pct": 0.1984,
+      "avg_daily_range_pct": 4.35,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:26:43.800181+00:00"
+      "updated_at": "2026-11-29T06:26:32.429553+00:00"
     },
     {
       "ticker": "SIBN",
@@ -724,13 +778,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 506.35,
-      "avg_daily_turnover_rub": 480954624.25,
-      "spread_pct": 0.2778,
-      "avg_daily_range_pct": 3.58,
+      "avg_daily_turnover_rub": 490879311.11,
+      "spread_pct": 0.1092,
+      "avg_daily_range_pct": 3.66,
       "volatility_tag": "MID_VOL",
       "trend": "UP",
       "is_new": false,
-      "updated_at": "2026-11-28T06:26:46.701149+00:00"
+      "updated_at": "2026-11-29T06:26:35.212093+00:00"
     },
     {
       "ticker": "SFIN",
@@ -742,13 +796,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 568.6,
-      "avg_daily_turnover_rub": 77323350.98,
-      "spread_pct": 0.211,
-      "avg_daily_range_pct": 3.83,
+      "avg_daily_turnover_rub": 82192494.09,
+      "spread_pct": 0.1409,
+      "avg_daily_range_pct": 4.07,
       "volatility_tag": "MID_VOL",
       "trend": "DOWN",
       "is_new": false,
-      "updated_at": "2026-11-28T06:26:53.629739+00:00"
+      "updated_at": "2026-11-29T06:26:42.000872+00:00"
     },
     {
       "ticker": "PHOR",
@@ -760,13 +814,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 5073.0,
-      "avg_daily_turnover_rub": 414433991.6,
-      "spread_pct": 0.1376,
-      "avg_daily_range_pct": 2.66,
+      "avg_daily_turnover_rub": 422088067.78,
+      "spread_pct": 0.1377,
+      "avg_daily_range_pct": 2.73,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:27:27.180278+00:00"
+      "updated_at": "2026-11-29T06:27:15.385098+00:00"
     },
     {
       "ticker": "TATNP",
@@ -778,13 +832,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 552.6,
-      "avg_daily_turnover_rub": 422001034.62,
-      "spread_pct": 0.1086,
+      "avg_daily_turnover_rub": 417727961.78,
+      "spread_pct": 0.1453,
       "avg_daily_range_pct": 3.05,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:27:28.830654+00:00"
+      "updated_at": "2026-11-29T06:27:16.936255+00:00"
     },
     {
       "ticker": "MAGN",
@@ -796,13 +850,13 @@
       "sell_available": true,
       "lot": 10,
       "last_price": 21.225,
-      "avg_daily_turnover_rub": 71028658.77,
-      "spread_pct": 0.1417,
-      "avg_daily_range_pct": 3.1,
+      "avg_daily_turnover_rub": 74824177.34,
+      "spread_pct": 0.0707,
+      "avg_daily_range_pct": 3.25,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:27:31.245880+00:00"
+      "updated_at": "2026-11-29T06:27:19.218938+00:00"
     },
     {
       "ticker": "VTBR",
@@ -814,13 +868,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 57.55,
-      "avg_daily_turnover_rub": 4206756365.3,
-      "spread_pct": 0.0781,
-      "avg_daily_range_pct": 3.51,
+      "avg_daily_turnover_rub": 4330320890.39,
+      "spread_pct": 0.0174,
+      "avg_daily_range_pct": 3.67,
       "volatility_tag": "MID_VOL",
       "trend": "UP",
       "is_new": false,
-      "updated_at": "2026-11-28T06:27:31.925156+00:00"
+      "updated_at": "2026-11-29T06:27:19.763226+00:00"
     },
     {
       "ticker": "AQUA",
@@ -832,13 +886,31 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 331.1,
-      "avg_daily_turnover_rub": 124603535.29,
-      "spread_pct": 0.241,
-      "avg_daily_range_pct": 4.31,
+      "avg_daily_turnover_rub": 110359412.72,
+      "spread_pct": 0.1502,
+      "avg_daily_range_pct": 4.48,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:28:00.468387+00:00"
+      "updated_at": "2026-11-29T06:27:47.380012+00:00"
+    },
+    {
+      "ticker": "LSRG",
+      "figi": "BBG004S68C39",
+      "name": "Группа ЛСР",
+      "trade_method": "API",
+      "api_trade_available": true,
+      "buy_available": true,
+      "sell_available": true,
+      "lot": 1,
+      "last_price": 797.0,
+      "avg_daily_turnover_rub": 332593098.84,
+      "spread_pct": 0.2543,
+      "avg_daily_range_pct": 8.63,
+      "volatility_tag": "HIGH_VOL",
+      "trend": "DOWN",
+      "is_new": true,
+      "updated_at": "2026-11-29T06:28:10.655411+00:00"
     },
     {
       "ticker": "YDEX",
@@ -850,13 +922,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 3259.5,
-      "avg_daily_turnover_rub": 1810018401.25,
-      "spread_pct": 0.1226,
-      "avg_daily_range_pct": 1.92,
-      "volatility_tag": "LOW_VOL",
+      "avg_daily_turnover_rub": 1842924264.44,
+      "spread_pct": 0.1379,
+      "avg_daily_range_pct": 2.01,
+      "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:28:39.132111+00:00"
+      "updated_at": "2026-11-29T06:28:25.957760+00:00"
     },
     {
       "ticker": "MTLR",
@@ -868,13 +940,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 40.1,
-      "avg_daily_turnover_rub": 257420759.3,
-      "spread_pct": 0.1248,
-      "avg_daily_range_pct": 3.72,
+      "avg_daily_turnover_rub": 267389323.69,
+      "spread_pct": 0.1499,
+      "avg_daily_range_pct": 3.83,
       "volatility_tag": "MID_VOL",
       "trend": "DOWN",
       "is_new": false,
-      "updated_at": "2026-11-28T06:28:48.740034+00:00"
+      "updated_at": "2026-11-29T06:28:35.522794+00:00"
     },
     {
       "ticker": "MDMG",
@@ -886,13 +958,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 1285.6,
-      "avg_daily_turnover_rub": 61248006.17,
-      "spread_pct": 0.2958,
-      "avg_daily_range_pct": 2.3,
+      "avg_daily_turnover_rub": 61210720.07,
+      "spread_pct": 0.1095,
+      "avg_daily_range_pct": 2.44,
       "volatility_tag": "MID_VOL",
       "trend": "UP",
       "is_new": false,
-      "updated_at": "2026-11-28T06:28:52.089366+00:00"
+      "updated_at": "2026-11-29T06:28:38.688415+00:00"
     },
     {
       "ticker": "SBERP",
@@ -904,13 +976,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 289.24,
-      "avg_daily_turnover_rub": 369813973.31,
-      "spread_pct": 0.0795,
-      "avg_daily_range_pct": 1.7,
+      "avg_daily_turnover_rub": 379605796.52,
+      "spread_pct": 0.0312,
+      "avg_daily_range_pct": 1.75,
       "volatility_tag": "LOW_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:28:53.739976+00:00"
+      "updated_at": "2026-11-29T06:28:40.223778+00:00"
     },
     {
       "ticker": "LENT",
@@ -922,13 +994,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 1923.0,
-      "avg_daily_turnover_rub": 104618478.3,
-      "spread_pct": 0.2599,
-      "avg_daily_range_pct": 3.12,
+      "avg_daily_turnover_rub": 114671703.39,
+      "spread_pct": 0.2088,
+      "avg_daily_range_pct": 3.28,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:28:54.390392+00:00"
+      "updated_at": "2026-11-29T06:28:40.754513+00:00"
     },
     {
       "ticker": "RNFT",
@@ -940,13 +1012,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 71.0,
-      "avg_daily_turnover_rub": 235152155.77,
-      "spread_pct": 0.0705,
-      "avg_daily_range_pct": 4.44,
+      "avg_daily_turnover_rub": 255334415.19,
+      "spread_pct": 0.0703,
+      "avg_daily_range_pct": 4.8,
       "volatility_tag": "MID_VOL",
       "trend": "DOWN",
       "is_new": false,
-      "updated_at": "2026-11-28T06:28:59.545469+00:00"
+      "updated_at": "2026-11-29T06:28:45.788187+00:00"
     },
     {
       "ticker": "NLMK",
@@ -958,13 +1030,13 @@
       "sell_available": true,
       "lot": 10,
       "last_price": 69.38,
-      "avg_daily_turnover_rub": 58005437.22,
-      "spread_pct": 0.1735,
-      "avg_daily_range_pct": 3.43,
+      "avg_daily_turnover_rub": 59094906.02,
+      "spread_pct": 0.116,
+      "avg_daily_range_pct": 3.6,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:29:04.451122+00:00"
+      "updated_at": "2026-11-29T06:28:50.573340+00:00"
     },
     {
       "ticker": "LKOH",
@@ -976,13 +1048,13 @@
       "sell_available": true,
       "lot": 1,
       "last_price": 5913.5,
-      "avg_daily_turnover_rub": 5890893058.4,
-      "spread_pct": 0.0844,
-      "avg_daily_range_pct": 2.36,
+      "avg_daily_turnover_rub": 6078485430.06,
+      "spread_pct": 0.135,
+      "avg_daily_range_pct": 2.38,
       "volatility_tag": "MID_VOL",
       "trend": "SIDEWAYS",
       "is_new": false,
-      "updated_at": "2026-11-28T06:29:17.633325+00:00"
+      "updated_at": "2026-11-29T06:29:03.616282+00:00"
     }
   ]
 }
