@@ -3454,5 +3454,14 @@
     "entry_time": "2026-12-02T12:01:41.295962+00:00",
     "entry_price": 19.68,
     "entry_prob": 0.7642
+  },
+  {
+    "ticker": "UWGN",
+    "mode": "swing",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-02T14:31:45.727948+00:00",
+    "entry_price": 19.78,
+    "entry_prob": 0.6
   }
 ]
