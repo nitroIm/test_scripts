@@ -3385,5 +3385,22 @@
     "pnl_pct": -2.01,
     "pnl_rub": -0.4,
     "balance_after": 10394.59
+  },
+  {
+    "ticker": "SMLT",
+    "mode": "swing",
+    "side": "short",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-01T12:46:23.684000+00:00",
+    "entry_price": 289.2,
+    "entry_prob": "0.48453045",
+    "exit_time": "2026-12-02T07:01:40.987816+00:00",
+    "exit_price": 294.0,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 18.25,
+    "pnl_pct": -1.66,
+    "pnl_rub": -4.8,
+    "balance_after": 10679.0
   }
 ]
