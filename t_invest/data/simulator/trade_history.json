@@ -3463,5 +3463,22 @@
     "entry_time": "2026-12-02T14:31:45.727948+00:00",
     "entry_price": 19.78,
     "entry_prob": 0.6
+  },
+  {
+    "ticker": "UWGN",
+    "mode": "intraday",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-02T12:01:41.295962+00:00",
+    "entry_price": 19.68,
+    "entry_prob": 0.7642018942370331,
+    "exit_time": "2026-12-03T07:01:47.348944+00:00",
+    "exit_price": 19.5,
+    "reason": "TIME_EXIT",
+    "duration_hours": 19.0,
+    "pnl_pct": 0.91,
+    "pnl_rub": 0.18,
+    "balance_after": 10416.03
   }
 ]
