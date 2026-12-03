@@ -3506,5 +3506,14 @@
     "entry_time": "2026-12-03T08:16:31.830162+00:00",
     "entry_price": 19.58,
     "entry_prob": 0.5238
+  },
+  {
+    "ticker": "CNRU",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-03T11:16:23.959592+00:00",
+    "entry_price": 791.4,
+    "entry_prob": "0.7212"
   }
 ]
