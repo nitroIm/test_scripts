@@ -3497,5 +3497,14 @@
     "pnl_pct": -0.31,
     "pnl_rub": -0.06,
     "balance_after": 10396.04
+  },
+  {
+    "ticker": "UWGN",
+    "mode": "swing",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-03T08:16:31.830162+00:00",
+    "entry_price": 19.58,
+    "entry_prob": 0.5238
   }
 ]
