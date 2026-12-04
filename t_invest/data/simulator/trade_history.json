@@ -3576,5 +3576,22 @@
     "entry_time": "2026-12-04T07:31:33.087322+00:00",
     "entry_price": 819.6,
     "entry_prob": 0.4826
+  },
+  {
+    "ticker": "UWGN",
+    "mode": "swing",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-03T08:16:31.830162+00:00",
+    "entry_price": 19.58,
+    "entry_prob": 0.5238322313890023,
+    "exit_time": "2026-12-04T07:46:40.080415+00:00",
+    "exit_price": 19.5,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 23.5,
+    "pnl_pct": -0.41,
+    "pnl_rub": -0.08,
+    "balance_after": 9309.6
   }
 ]
