@@ -3637,5 +3637,22 @@
     "entry_time": "2026-12-04T13:31:37.687613+00:00",
     "entry_price": 812.8,
     "entry_prob": 0.7518
+  },
+  {
+    "ticker": "CNRU",
+    "mode": "intraday",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-04T13:31:37.687613+00:00",
+    "entry_price": 812.8,
+    "entry_prob": 0.7518002363987889,
+    "exit_time": "2026-12-04T14:46:51.213599+00:00",
+    "exit_price": 802.8,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 1.25,
+    "pnl_pct": 1.23,
+    "pnl_rub": 10.0,
+    "balance_after": 10911.59
   }
 ]
