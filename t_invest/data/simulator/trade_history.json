@@ -3628,5 +3628,14 @@
     "pnl_pct": -1.52,
     "pnl_rub": -12.4,
     "balance_after": 9276.8
+  },
+  {
+    "ticker": "CNRU",
+    "mode": "intraday",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-04T13:31:37.687613+00:00",
+    "entry_price": 812.8,
+    "entry_prob": 0.7518
   }
 ]
