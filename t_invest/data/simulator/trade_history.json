@@ -3611,5 +3611,22 @@
     "entry_time": "2026-12-04T09:46:24.490882+00:00",
     "entry_price": 816.4,
     "entry_prob": 0.71
+  },
+  {
+    "ticker": "CNRU",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-04T09:46:24.490882+00:00",
+    "entry_price": 816.4,
+    "entry_prob": 0.71,
+    "exit_time": "2026-12-04T10:46:23.989703+00:00",
+    "exit_price": 804.0,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 1.0,
+    "pnl_pct": -1.52,
+    "pnl_rub": -12.4,
+    "balance_after": 9276.8
   }
 ]
