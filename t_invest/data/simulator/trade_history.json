@@ -4010,5 +4010,14 @@
     "pnl_pct": -1.17,
     "pnl_rub": -0.3,
     "balance_after": 25.45
+  },
+  {
+    "ticker": "DELI",
+    "mode": "swing",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-07T12:31:49.762663+00:00",
+    "entry_price": 25.4,
+    "entry_prob": 0.5037
   }
 ]
