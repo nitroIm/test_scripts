@@ -3777,5 +3777,48 @@
     "entry_time": "2026-12-07T08:16:19.840965+00:00",
     "entry_price": 284.8,
     "entry_prob": 0.4996
+  },
+  {
+    "ticker": "DELI",
+    "mode": "swing",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-07T07:01:49.900674+00:00",
+    "entry_price": 28.45,
+    "entry_prob": 0.47575785950915167,
+    "exit_time": "2026-12-07T08:46:21.973547+00:00",
+    "exit_price": 27.5,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 1.74,
+    "pnl_pct": -3.34,
+    "pnl_rub": -0.95,
+    "balance_after": 9554.39
+  },
+  {
+    "ticker": "DELI",
+    "mode": "swing",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-07T07:01:49.900674+00:00",
+    "entry_price": 28.45,
+    "entry_prob": 0.49560502090824543,
+    "exit_time": "2026-12-07T08:46:21.973547+00:00",
+    "exit_price": 27.5,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 1.74,
+    "pnl_pct": 3.34,
+    "pnl_rub": 0.95,
+    "balance_after": 9583.79
+  },
+  {
+    "ticker": "DELI",
+    "mode": "swing",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-07T08:46:21.973547+00:00",
+    "entry_price": 27.5,
+    "entry_prob": 0.4935
   }
 ]
