@@ -455,9 +455,9 @@
       },
       "tp": 277.03200000000004,
       "sl": 291.312,
-      "trailing_stop": 287.53799999999995,
+      "trailing_stop": 284.172,
       "highest": 285.6,
-      "lowest": 281.9,
+      "lowest": 278.6,
       "exit_time": "2026-12-09T07:01:49.900674+00:00",
       "figi": "BBG00F6NKQX3"
     },
@@ -491,9 +491,9 @@
       },
       "tp": 140.65,
       "sl": 147.9,
-      "trailing_stop": 145.962,
+      "trailing_stop": 143.82,
       "highest": 145.0,
-      "lowest": 143.1,
+      "lowest": 141.0,
       "exit_time": "2026-12-09T07:16:36.041373+00:00",
       "figi": "TCS60A0JQ9P9"
     },
@@ -599,9 +599,9 @@
       },
       "tp": 26.675,
       "sl": 28.05,
-      "trailing_stop": 28.05,
+      "trailing_stop": 27.438,
       "highest": 27.5,
-      "lowest": 27.3,
+      "lowest": 26.9,
       "exit_time": "2026-12-09T08:46:21.973547+00:00",
       "figi": "TCS00A107J11"
     }
