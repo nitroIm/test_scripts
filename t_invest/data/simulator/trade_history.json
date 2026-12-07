@@ -4141,5 +4141,39 @@
     "entry_time": "2026-12-07T15:31:53.475679+00:00",
     "entry_price": 24.6,
     "entry_prob": 0.4986
+  },
+  {
+    "ticker": "CNRU",
+    "mode": "intraday",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-07T15:31:53.475679+00:00",
+    "entry_price": 860.0,
+    "entry_prob": 0.7563621674110905,
+    "exit_time": "2026-12-07T15:46:29.961985+00:00",
+    "exit_price": 834.0,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 0.24,
+    "pnl_pct": 3.02,
+    "pnl_rub": 26.0,
+    "balance_after": 13164.75
+  },
+  {
+    "ticker": "CNRU",
+    "mode": "swing",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-07T15:31:53.475679+00:00",
+    "entry_price": 860.0,
+    "entry_prob": 0.5477143571120482,
+    "exit_time": "2026-12-07T15:46:29.961985+00:00",
+    "exit_price": 834.0,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 0.24,
+    "pnl_pct": 3.02,
+    "pnl_rub": 26.0,
+    "balance_after": 14050.75
   }
 ]
