@@ -3759,5 +3759,23 @@
     "entry_time": "2026-12-07T07:16:36.041373+00:00",
     "entry_price": 145.0,
     "entry_prob": 0.4734
+  },
+  {
+    "ticker": "CNRU",
+    "mode": "swing",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-07T08:16:19.840965+00:00",
+    "entry_price": 810.4,
+    "entry_prob": 0.516
+  },
+  {
+    "ticker": "SMLT",
+    "mode": "swing",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-07T08:16:19.840965+00:00",
+    "entry_price": 284.8,
+    "entry_prob": 0.4996
   }
 ]
