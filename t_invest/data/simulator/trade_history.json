@@ -3820,5 +3820,57 @@
     "entry_time": "2026-12-07T08:46:21.973547+00:00",
     "entry_price": 27.5,
     "entry_prob": 0.4935
+  },
+  {
+    "ticker": "DELI",
+    "mode": "swing",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-07T10:01:56.332530+00:00",
+    "entry_price": 26.7,
+    "entry_prob": 0.4737
+  },
+  {
+    "ticker": "SMLT",
+    "mode": "swing",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-07T08:16:19.840965+00:00",
+    "entry_price": 284.8,
+    "entry_prob": 0.4995923039142831,
+    "exit_time": "2026-12-07T10:01:56.332530+00:00",
+    "exit_price": 274.0,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 1.76,
+    "pnl_pct": -3.79,
+    "pnl_rub": -10.8,
+    "balance_after": 9801.45
+  },
+  {
+    "ticker": "SMLT",
+    "mode": "swing",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-07T07:01:49.900674+00:00",
+    "entry_price": 285.6,
+    "entry_prob": 0.47373501069879226,
+    "exit_time": "2026-12-07T10:01:56.332530+00:00",
+    "exit_price": 274.0,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 3.0,
+    "pnl_pct": 4.06,
+    "pnl_rub": 11.6,
+    "balance_after": 10098.65
+  },
+  {
+    "ticker": "SMLT",
+    "mode": "swing",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-07T10:01:56.332530+00:00",
+    "entry_price": 274.0,
+    "entry_prob": 0.4876
   }
 ]
