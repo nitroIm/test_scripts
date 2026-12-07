@@ -3889,5 +3889,31 @@
     "pnl_pct": 3.82,
     "pnl_rub": 1.05,
     "balance_after": 9829.32
+  },
+  {
+    "ticker": "DELI",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-07T10:46:27.946179+00:00",
+    "entry_price": 25.75,
+    "entry_prob": 0.706
+  },
+  {
+    "ticker": "SPBE",
+    "mode": "swing",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-07T07:16:36.041373+00:00",
+    "entry_price": 145.0,
+    "entry_prob": 0.4734154874074669,
+    "exit_time": "2026-12-07T10:46:27.946179+00:00",
+    "exit_price": 139.3,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 3.5,
+    "pnl_pct": 3.93,
+    "pnl_rub": 5.7,
+    "balance_after": 9899.26
   }
 ]
