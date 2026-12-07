@@ -3750,5 +3750,14 @@
     "entry_time": "2026-12-07T07:01:49.900674+00:00",
     "entry_price": 285.6,
     "entry_prob": 0.4737
+  },
+  {
+    "ticker": "SPBE",
+    "mode": "swing",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-07T07:16:36.041373+00:00",
+    "entry_price": 145.0,
+    "entry_prob": 0.4734
   }
 ]
