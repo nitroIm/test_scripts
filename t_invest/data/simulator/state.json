@@ -527,9 +527,9 @@
       },
       "tp": 265.78,
       "sl": 279.48,
-      "trailing_stop": 279.48,
+      "trailing_stop": 269.20959999999997,
       "highest": 274.0,
-      "lowest": 273.0,
+      "lowest": 262.9,
       "exit_time": "2026-12-09T10:01:56.332530+00:00",
       "figi": "BBG00F6NKQX3"
     },
@@ -564,7 +564,7 @@
       "tp": 26.136249999999997,
       "sl": 25.4925,
       "trailing_stop": 25.4925,
-      "highest": 25.75,
+      "highest": 25.9,
       "lowest": 25.75,
       "exit_time": "2026-12-07T18:46:27.946179+00:00",
       "figi": "TCS00A107J11"
@@ -621,11 +621,10 @@
   "cooldown": {
     "EUTR_swing": "2026-11-16T08:01:29.864634+00:00",
     "MVID_swing": "2026-11-16T08:01:29.864634+00:00",
-    "ETLN_swing": "2026-11-16T08:01:29.864634+00:00",
-    "SMLT_swing_long": "2026-12-07T11:01:56.332530+00:00"
+    "ETLN_swing": "2026-11-16T08:01:29.864634+00:00"
   },
   "deposit_v3": true,
-  "alert_sent_v3": false,
+  "alert_sent_v3": true,
   "daily_trades": {
     "date": "2026-11-16",
     "intraday": 3,
