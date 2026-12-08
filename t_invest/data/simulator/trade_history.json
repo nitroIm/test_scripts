@@ -4383,5 +4383,22 @@
     "entry_time": "2026-12-08T11:16:30.240399+00:00",
     "entry_price": 134.3,
     "entry_prob": 0.4916
+  },
+  {
+    "ticker": "DELI",
+    "mode": "swing",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-08T08:31:46.117982+00:00",
+    "entry_price": 21.75,
+    "entry_prob": 0.49202474898288906,
+    "exit_time": "2026-12-08T12:16:19.282305+00:00",
+    "exit_price": 20.9,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 3.74,
+    "pnl_pct": -3.91,
+    "pnl_rub": -0.85,
+    "balance_after": 9751.54
   }
 ]
