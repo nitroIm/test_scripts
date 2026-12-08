@@ -4252,5 +4252,23 @@
     "pnl_pct": 3.47,
     "pnl_rub": 4.8,
     "balance_after": 10189.33
+  },
+  {
+    "ticker": "SMLT",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-08T07:46:21.402566+00:00",
+    "entry_price": 232.2,
+    "entry_prob": 0.7599
+  },
+  {
+    "ticker": "SMLT",
+    "mode": "swing",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-08T07:46:21.402566+00:00",
+    "entry_price": 232.2,
+    "entry_prob": 0.5383
   }
 ]
