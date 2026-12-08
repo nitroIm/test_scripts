@@ -4322,5 +4322,31 @@
     "entry_time": "2026-12-08T08:31:46.117982+00:00",
     "entry_price": 21.75,
     "entry_prob": 0.492
+  },
+  {
+    "ticker": "SMLT",
+    "mode": "swing",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-08T08:01:49.463742+00:00",
+    "entry_price": 229.4,
+    "entry_prob": 0.524866916165235,
+    "exit_time": "2026-12-08T09:01:46.533840+00:00",
+    "exit_price": 221.4,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 1.0,
+    "pnl_pct": 3.49,
+    "pnl_rub": 8.0,
+    "balance_after": 9831.75
+  },
+  {
+    "ticker": "SMLT",
+    "mode": "swing",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-08T09:01:46.533840+00:00",
+    "entry_price": 221.4,
+    "entry_prob": 0.5444
   }
 ]
