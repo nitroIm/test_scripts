@@ -4218,5 +4218,39 @@
     "entry_time": "2026-12-08T07:01:44.541169+00:00",
     "entry_price": 828.8,
     "entry_prob": 0.5708
+  },
+  {
+    "ticker": "SMLT",
+    "mode": "swing",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-07T14:46:38.093467+00:00",
+    "entry_price": 254.9,
+    "entry_prob": 0.5281704661265554,
+    "exit_time": "2026-12-08T07:31:29.708377+00:00",
+    "exit_price": 244.6,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 16.75,
+    "pnl_pct": 4.04,
+    "pnl_rub": 10.3,
+    "balance_after": 10046.03
+  },
+  {
+    "ticker": "SPBE",
+    "mode": "swing",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-07T11:46:15.433014+00:00",
+    "entry_price": 138.5,
+    "entry_prob": 0.5091070606389378,
+    "exit_time": "2026-12-08T07:31:29.708377+00:00",
+    "exit_price": 133.7,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 19.75,
+    "pnl_pct": 3.47,
+    "pnl_rub": 4.8,
+    "balance_after": 10189.33
   }
 ]
