@@ -8,11 +8,11 @@
     "last_loss_alert": 0
   },
   "swing": {
-    "min_prob": 0.51,
-    "trail_mult": 1.4,
+    "min_prob": 0.53,
+    "trail_mult": 1.5,
     "news_block": -0.5,
     "starvation_count": 0,
-    "last_loss_alert": 3,
+    "last_loss_alert": 4,
     "last_crush_alert": 0
   }
 }
