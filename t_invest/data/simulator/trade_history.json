@@ -4365,5 +4365,14 @@
     "pnl_pct": -0.5,
     "pnl_rub": -1.1,
     "balance_after": 9814.33
+  },
+  {
+    "ticker": "SMLT",
+    "mode": "swing",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-08T10:46:24.284899+00:00",
+    "entry_price": 225.2,
+    "entry_prob": 0.5766
   }
 ]
