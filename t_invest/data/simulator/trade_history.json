@@ -4400,5 +4400,22 @@
     "pnl_pct": -3.91,
     "pnl_rub": -0.85,
     "balance_after": 9751.54
+  },
+  {
+    "ticker": "SPBE",
+    "mode": "swing",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-07T12:46:17.533967+00:00",
+    "entry_price": 137.4,
+    "entry_prob": 0.4978645339814821,
+    "exit_time": "2026-12-08T12:46:25.687330+00:00",
+    "exit_price": 134.5,
+    "reason": "TIME_EXIT",
+    "duration_hours": 24.0,
+    "pnl_pct": -2.11,
+    "pnl_rub": -2.9,
+    "balance_after": 9885.98
   }
 ]
