@@ -46,18 +46,14 @@ def get_sentiment_text(ticker, news_data):
     score = 0.0
     if isinstance(news_data, dict):
         try:
-            # Проверяем вложенную структуру {"data": {"SMLT": 0.5}}
             if "data" in news_data and isinstance(news_data["data"], dict):
                 val = news_data["data"].get(ticker, 0.0)
-            # Проверяем плоскую структуру {"SMLT": 0.5}
             else:
                 val = news_data.get(ticker, 0.0)
             
-            # Если вдруг значение - это словарь типа {"score": 0.5}
             if isinstance(val, dict):
                 val = val.get("score", 0.0)
                 
-            # Насильно приводим к float. Если там null или текст - будет 0.0
             score = float(val) if val is not None else 0.0
         except (ValueError, TypeError):
             score = 0.0
@@ -136,31 +132,37 @@ def main():
     all_stocks = whitelist_data.get("data", [])
     total_found = len(all_stocks)
     
+    # Объединяем тикеры для Лонга и Шорта, чтобы в отчете были все цели
     long_tickers = best_params.get("long_tickers", [])
-    top_stocks = [s for s in all_stocks if s["ticker"] in long_tickers]
+    short_tickers = best_params.get("short_tickers", [])
+    target_tickers = set(long_tickers + short_tickers)
+    
+    top_stocks = [s for s in all_stocks if s["ticker"] in target_tickers]
     
     if not top_stocks:
         log.error("Не найдены данные по выбранным тикерам.")
         sys.exit(1)
 
+    # Получаем данные по моделям (Лонг и Шорт отдельно)
     try:
-        intraday_data = best_params["intraday"]["long"]
-        intraday_model = intraday_data.get("source", "ML")
-        intraday_score = intraday_data.get("metrics", {}).get("score", 0.0)
-        
-        swing_data = best_params["swing"]["long"]
-        swing_model = swing_data.get("source", "ML")
-        swing_score = swing_data.get("metrics", {}).get("score", 0.0)
-    except (KeyError, TypeError):
-        intraday_model = "ML"
-        intraday_score = 0.0
-        swing_model = "ML"
-        swing_score = 0.0
+        int_l = best_params["intraday"]["long"]
+        int_s = best_params["intraday"]["short"]
+        swg_l = best_params["swing"]["long"]
+        swg_s = best_params["swing"]["short"]
 
+        int_l_model, int_l_score = int_l.get("source", "ML"), int_l.get("metrics", {}).get("score", 0.0)
+        int_s_model, int_s_score = int_s.get("source", "ML"), int_s.get("metrics", {}).get("score", 0.0)
+        swg_l_model, swg_l_score = swg_l.get("source", "ML"), swg_l.get("metrics", {}).get("score", 0.0)
+        swg_s_model, swg_s_score = swg_s.get("source", "ML"), swg_s.get("metrics", {}).get("score", 0.0)
+    except (KeyError, TypeError):
+        int_l_model = int_s_model = swg_l_model = swg_s_model = "ML"
+        int_l_score = int_s_score = swg_l_score = swg_s_score = 0.0
+
+    # ИЗМЕНЕНО: "Работаем в Лонг и Шорт"
     text = (
         f"☀️ <b>Цели на сегодня</b>\n\n"
         f"Сканер проанализировал рынок и выделил <b>{total_found}</b> ликвидных бумаг. "
-        f"Для торговли алгоритм выбрал <b>{len(top_stocks)}</b> целей. Работаем только в Лонг.\n\n"
+        f"Для торговли алгоритм выбрал <b>{len(top_stocks)}</b> целей. Работаем в Лонг и Шорт.\n\n"
         f"<b>В фокусе:</b>\n"
     )
 
@@ -172,10 +174,11 @@ def main():
             f"📰 Фон: {sent_text}\n"
         )
 
+    # Показываем метрики для обеих сторон
     text += (
         f"\n🤖 <b>Обучение завершено:</b>\n"
-        f"Intraday: {intraday_model} (Score: {intraday_score:.2f})\n"
-        f"Swing: {swing_model} (Score: {swing_score:.2f})\n\n"
+        f"Intraday L: {int_l_model} ({int_l_score:.2f}) | S: {int_s_model} ({int_s_score:.2f})\n"
+        f"Swing L: {swg_l_model} ({swg_l_score:.2f}) | S: {swg_s_model} ({swg_s_score:.2f})\n\n"
         f"⚠️ <i>Не ИИР. Торговля — риск.</i>"
     )
 
