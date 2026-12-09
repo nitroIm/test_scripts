@@ -4434,5 +4434,39 @@
     "pnl_pct": -0.27,
     "pnl_rub": -0.6,
     "balance_after": 10110.31
+  },
+  {
+    "ticker": "SPBE",
+    "mode": "swing",
+    "side": "short",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-08T11:16:30.240399+00:00",
+    "entry_price": 134.3,
+    "entry_prob": 0.4916388290388715,
+    "exit_time": "2026-12-09T07:01:45.822793+00:00",
+    "exit_price": 136.9,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 19.75,
+    "pnl_pct": -1.94,
+    "pnl_rub": -2.6,
+    "balance_after": 9791.1
+  },
+  {
+    "ticker": "CNRU",
+    "mode": "swing",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-08T07:01:44.541169+00:00",
+    "entry_price": 828.8,
+    "entry_prob": 0.5707669580174669,
+    "exit_time": "2026-12-09T07:01:45.822793+00:00",
+    "exit_price": 815.6,
+    "reason": "TIME_EXIT",
+    "duration_hours": 24.0,
+    "pnl_pct": -1.59,
+    "pnl_rub": -13.2,
+    "balance_after": 10606.7
   }
 ]
