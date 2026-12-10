@@ -4555,5 +4555,31 @@
     "pnl_pct": -1.31,
     "pnl_rub": -1.8,
     "balance_after": 10118.88
+  },
+  {
+    "ticker": "SMLT",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-10T11:46:19.755666+00:00",
+    "entry_price": 223.7,
+    "entry_prob": 0.7038336874347192,
+    "exit_time": "2026-12-10T12:46:16.848040+00:00",
+    "exit_price": 219.5,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 1.0,
+    "pnl_pct": -1.88,
+    "pnl_rub": -4.2,
+    "balance_after": 10338.51
+  },
+  {
+    "ticker": "SPBE",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-10T12:46:16.848040+00:00",
+    "entry_price": 135.7,
+    "entry_prob": 0.6912
   }
 ]
