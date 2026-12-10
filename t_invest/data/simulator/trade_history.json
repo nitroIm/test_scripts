@@ -4529,5 +4529,14 @@
     "entry_time": "2026-12-10T11:02:06.514453+00:00",
     "entry_price": 137.0,
     "entry_prob": 0.7968
+  },
+  {
+    "ticker": "SMLT",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-10T11:46:19.755666+00:00",
+    "entry_price": 223.7,
+    "entry_prob": 0.7038
   }
 ]
