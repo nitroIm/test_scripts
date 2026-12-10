@@ -4520,5 +4520,14 @@
     "pnl_pct": -1.08,
     "pnl_rub": -1.5,
     "balance_after": 10344.93
+  },
+  {
+    "ticker": "SPBE",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-10T11:02:06.514453+00:00",
+    "entry_price": 137.0,
+    "entry_prob": 0.7968
   }
 ]
