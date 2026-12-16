@@ -1,13 +1,15 @@
 # ============================================================
-# T-INVEST - AUDIT RUNNER (FINAL LOGIC)
+# T-INVEST - AUDIT RUNNER (v2.1)
 # Path: t_invest/audit/run_audit.py
+# Python: 3.10, PROD
 #
-# ИЗМЕНЕНИЯ:
-#   - ФИКС: алерты "LOSS подряд" больше не дублируются на каждом
-#     запуске — срабатывает только при НОВОМ лоссе в серии
-#     (метка last_loss_alert хранится в конфиге).
-#   - То же для логики "мясорубки" (метка last_crush_alert).
-#   - Конфиг сохраняется и когда менялись только метки алертов.
+# ЛОГИКА:
+#  1) Мясорубка: >=5 закрытых за день и винрейт <40% -> +0.02, потолок 0.60.
+#  2) 3 LOSS подряд -> +0.02 + трейлинг +0.2, потолок 0.60.
+#  3) ГОЛОДАНИЕ: если за последние 2 часа не было ни одного BUY по режиму
+#     (или сегодня входов вообще нет) -> снижаем порог.
+#     Шаг: 0.10 если >0.60, 0.05 если >0.50, иначе 0.02. Пол 0.35.
+#  4) Смена лучшей модели по режиму -> сброс порога к 0.45.
 # ============================================================
 
 import os
@@ -23,16 +25,23 @@ log = logging.getLogger("audit")
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
 HISTORY_FILE = BASE_DIR / "t_invest/data/simulator/trade_history.json"
 CONFIG_FILE = BASE_DIR / "t_invest/data/simulator/simulator_config.json"
-STATE_FILE = BASE_DIR / "t_invest/data/simulator/state.json" # Нужен для проверки лимитов
+BEST_PARAMS_FILE = BASE_DIR / "t_invest/data/model/best_params.json"
 
 TG_TOKEN = os.environ.get("INVEST_BOT_TOKEN")
 TG_CHAT_ID = os.environ.get("INVEST_BOT_CHAT_ID")
 KLG_TZ = timezone(timedelta(hours=2))
 
+DEFAULT_MIN_PROB = 0.45
+MIN_PROB_FLOOR = 0.35
+MAX_PROB_CEIL = 0.60
+STARVATION_HOURS = 2   # сколько часов без новых входов считаем голоданием
+
 def send_tg(text):
     if not TG_TOKEN or not TG_CHAT_ID: return
     try:
-        requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendMessage", json={"chat_id": TG_CHAT_ID, "text": text, "parse_mode": "HTML"}, timeout=10)
+        requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendMessage",
+                      json={"chat_id": TG_CHAT_ID, "text": text, "parse_mode": "HTML"},
+                      timeout=10)
     except Exception as e:
         log.error(f"TG error: {e}")
 
@@ -46,110 +55,131 @@ def save_json(path, data):
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2)
 
+def parse_dt(s):
+    try:
+        return datetime.fromisoformat(s)
+    except Exception:
+        return None
+
 def main():
-    log.info("STARTING AUDIT")
-    
+    log.info("STARTING AUDIT v2.1")
+    now_utc = datetime.now(timezone.utc)
+    now_klg = now_utc.astimezone(KLG_TZ)
+    today_str = now_klg.strftime("%Y-%m-%d")
+
     history = load_json(HISTORY_FILE, [])
-    state = load_json(STATE_FILE, {})
-    
+    best_params = load_json(BEST_PARAMS_FILE, {})
+
     config = load_json(CONFIG_FILE, {
-        "intraday": {"min_prob": 0.45, "trail_mult": 0.8, "news_block": -0.5, "starvation_count": 0},
-        "swing": {"min_prob": 0.45, "trail_mult": 0.8, "news_block": -0.5, "starvation_count": 0}
+        "intraday": {"min_prob": DEFAULT_MIN_PROB, "trail_mult": 0.8, "news_block": -0.5, "starvation_count": 0},
+        "swing":    {"min_prob": DEFAULT_MIN_PROB, "trail_mult": 0.8, "news_block": -0.5, "starvation_count": 0}
     })
 
-    # Защита от старых конфигов
     for mode in ["intraday", "swing"]:
-        if "starvation_count" not in config[mode]:
-            config[mode]["starvation_count"] = 0
+        config[mode].setdefault("starvation_count", 0)
+        config[mode].setdefault("last_model", None)
+        config[mode].setdefault("min_prob", DEFAULT_MIN_PROB)
 
-    today_str = datetime.now(KLG_TZ).strftime("%Y-%m-%d")
-    changes_made = []
-    config_changed = False
-    
+    changes = []
+
     for mode in ["intraday", "swing"]:
-        # Берем закрытые сделки за сегодня
-        today_sells = [t for t in history if t.get("type") == "SELL" and t.get("mode") == mode and t.get("exit_time", "").startswith(today_str)]
-        
-        total_trades = len(today_sells)
+        # 1) Закрытые сделки за сегодня (для винрейта и серии)
+        today_sells = [t for t in history
+                       if t.get("type") == "SELL"
+                       and t.get("mode") == mode
+                       and t.get("exit_time", "").startswith(today_str)]
+
+        total_closed = len(today_sells)
         wins = sum(1 for t in today_sells if t.get("result") == "WIN")
-        winrate = (wins / total_trades * 100) if total_trades > 0 else 0.0
-        
-        # Считаем убытки подряд
-        consecutive_losses = 0
+        winrate = (wins / total_closed * 100) if total_closed > 0 else 0.0
+
+        consec_loss = 0
         for t in reversed(today_sells):
-            if t.get("result") == "LOSS":
-                consecutive_losses += 1
-            else:
-                break
-        
-        # Проверяем лимит сделок (чтобы не включать голодание, если лимит исчерпан)
-        max_trades = 3 if mode == "intraday" else 2
-        daily_trades_count = state.get("daily_trades", {}).get(mode, 0)
-        limit_reached = daily_trades_count >= max_trades
+            if t.get("result") == "LOSS": consec_loss += 1
+            else: break
 
-        # Сброс метки серии убытков: серия закончилась (вин или новый день) — алерт снова готов
-        if consecutive_losses == 0 and config[mode].get("last_loss_alert", 0):
-            config[mode]["last_loss_alert"] = 0
-            config_changed = True
+        # 2) Последний BUY по режиму (по нему считаем «голодание»)
+        last_buy_dt = None
+        for t in history:
+            if t.get("type") == "BUY" and t.get("mode") == mode:
+                dt = parse_dt(t.get("entry_time", ""))
+                if dt and (last_buy_dt is None or dt > last_buy_dt):
+                    last_buy_dt = dt
 
-        # Сброс метки "мясорубки": условие больше не выполняется
-        if total_trades < 5 and config[mode].get("last_crush_alert", 0):
-            config[mode]["last_crush_alert"] = 0
-            config_changed = True
+        if last_buy_dt:
+            hours_since_buy = (now_utc - last_buy_dt).total_seconds() / 3600.0
+        else:
+            hours_since_buy = 999.0
 
-        log.info(f"{mode.upper()}: Сделок: {total_trades}, Винрейт: {winrate:.1f}%, Убытков подряд: {consecutive_losses}, Голодание: {config[mode]['starvation_count']}, Лимит: {limit_reached}")
+        # 3) Смена модели -> сброс порога
+        try:
+            cur_model = best_params.get(mode, {}).get("long", {}).get("source")
+        except Exception:
+            cur_model = None
 
-        # ЛОГИКА 1: Мясорубка (много сделок, плохой винрейт)
-        if total_trades >= 5 and winrate < 40.0:
-            config[mode]["starvation_count"] = 0
-            # ФИКС: срабатывает только если сделок стало больше, чем на прошлом алерте
-            if total_trades > config[mode].get("last_crush_alert", 0):
-                old_prob = config[mode]["min_prob"]
-                config[mode]["min_prob"] = min(0.75, round(old_prob + 0.02, 2))
-                config[mode]["trail_mult"] = min(1.5, round(config[mode]["trail_mult"] + 0.2, 1))
-                config[mode]["last_crush_alert"] = total_trades
-                config_changed = True
-                if old_prob != config[mode]["min_prob"]:
-                    changes_made.append(f"{mode.upper()}: Винрейт {winrate:.1f}% на {total_trades} сделках. Порог: {old_prob}->{config[mode]['min_prob']}.")
-        
-        # ЛОГИКА 2: Серия убытков
-        elif consecutive_losses >= 3 and consecutive_losses > config[mode].get("last_loss_alert", 0):
-            old_prob = config[mode]["min_prob"]
-            config[mode]["min_prob"] = min(0.75, round(old_prob + 0.02, 2))
+        if cur_model and config[mode].get("last_model") and cur_model != config[mode]["last_model"]:
+            if config[mode]["min_prob"] != DEFAULT_MIN_PROB:
+                old = config[mode]["min_prob"]
+                config[mode]["min_prob"] = DEFAULT_MIN_PROB
+                config[mode]["starvation_count"] = 0
+                changes.append(f"{mode.upper()}: смена модели ({config[mode]['last_model']} -> {cur_model}). Порог сброшен {old}->{DEFAULT_MIN_PROB}")
+        if cur_model:
+            config[mode]["last_model"] = cur_model
+
+        log.info(f"{mode.upper()}: closed={total_closed}, winrate={winrate:.1f}%, "
+                 f"consec_loss={consec_loss}, hours_since_buy={hours_since_buy:.1f}, "
+                 f"min_prob={config[mode]['min_prob']}, starv={config[mode]['starvation_count']}")
+
+        # 4) Мясорубка
+        if total_closed >= 5 and winrate < 40.0:
+            old = config[mode]["min_prob"]
+            new = min(MAX_PROB_CEIL, round(old + 0.02, 2))
+            config[mode]["min_prob"] = new
             config[mode]["trail_mult"] = min(1.5, round(config[mode]["trail_mult"] + 0.2, 1))
             config[mode]["starvation_count"] = 0
-            config[mode]["last_loss_alert"] = consecutive_losses
-            config_changed = True
-            if old_prob != config[mode]["min_prob"]:
-                changes_made.append(f"{mode.upper()}: {consecutive_losses} LOSS подряд. Порог: {old_prob}->{config[mode]['min_prob']}.")
+            if new != old:
+                changes.append(f"{mode.upper()}: винрейт {winrate:.1f}% на {total_closed} сделках. Порог {old}->{new}")
 
-        # ЛОГИКА 3: Голодание (нет сделок, лимит не исчерпан)
-        elif total_trades == 0 and not limit_reached:
+        # 5) 3 LOSS подряд
+        elif consec_loss >= 3:
+            old = config[mode]["min_prob"]
+            new = min(MAX_PROB_CEIL, round(old + 0.02, 2))
+            config[mode]["min_prob"] = new
+            config[mode]["trail_mult"] = min(1.5, round(config[mode]["trail_mult"] + 0.2, 1))
+            config[mode]["starvation_count"] = 0
+            if new != old:
+                changes.append(f"{mode.upper()}: {consec_loss} LOSS подряд. Порог {old}->{new}")
+
+        # 6) ГОЛОДАНИЕ: >=2 часов без новых BUY
+        elif hours_since_buy >= STARVATION_HOURS:
             config[mode]["starvation_count"] += 1
-            log.info(f"{mode.upper()}: Нет сделок. Счетчик голодания: {config[mode]['starvation_count']}/2")
-            
-            if config[mode]["starvation_count"] >= 2:
-                old_prob = config[mode]["min_prob"]
-                config[mode]["min_prob"] = max(0.35, round(old_prob - 0.02, 2))
-                config[mode]["starvation_count"] = 0
-                if old_prob != config[mode]["min_prob"]:
-                    changes_made.append(f"{mode.upper()}: 2 часа без сделок. Порог снижен: {old_prob}->{config[mode]['min_prob']}")
+            log.info(f"{mode.upper()}: нет новых входов {hours_since_buy:.1f}ч. Счётчик голодания: {config[mode]['starvation_count']}")
 
-        # В остальных случаях просто сбрасываем счетчик голодания
+            if config[mode]["starvation_count"] >= 2:
+                old = config[mode]["min_prob"]
+                if old > 0.60:
+                    step = 0.10
+                elif old > 0.50:
+                    step = 0.05
+                else:
+                    step = 0.02
+                new = max(MIN_PROB_FLOOR, round(old - step, 2))
+                config[mode]["min_prob"] = new
+                config[mode]["starvation_count"] = 0
+                if new != old:
+                    changes.append(f"{mode.upper()}: нет входов {hours_since_buy:.1f}ч. Порог снижен {old}->{new}")
+
         else:
+            # вход был недавно — счётчик сбрасываем
             config[mode]["starvation_count"] = 0
 
-    # Сохраняем конфиг при любом изменении (включая сброс меток алертов)
-    if changes_made or config_changed:
+    if changes:
         save_json(CONFIG_FILE, config)
-        if changes_made:
-            msg = "🚨 <b>АУДИТ ВНЕС ИЗМЕНЕНИЯ</b>\n\n" + "\n".join([f"• {c}" for c in changes_made])
-            send_tg(msg)
-            log.info("Config updated.")
-        else:
-            log.info("Config saved (метки алертов обновлены).")
+        msg = "🚨 <b>АУДИТ ВНЁС ИЗМЕНЕНИЯ</b>\n\n" + "\n".join([f"• {c}" for c in changes])
+        send_tg(msg)
+        log.info("Config updated.")
     else:
-        log.info("Изменений не требуется. Бот в норме.")
+        log.info("Изменений не требуется.")
 
 if __name__ == "__main__":
     main()
