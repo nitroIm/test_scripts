@@ -1,13 +1,15 @@
 # ============================================================
 # T-INVEST - SIMULATOR (LONG/SHORT & SEPARATE MODES)
-# Version: 8.4
+# Version: 8.5
 # Path: t_invest/simulator/t_invest_simulator.py
 #
-# ИЗМЕНЕНИЯ:
-#   - Разрешено одновременное открытие Intraday и Swing по одному тикеру.
-#   - Убран глобальный 1-часовой бан на тикер.
-#   - Оставлен кулдаун на 30 мин / 1 час ТОЛЬКО после закрытия по убытку.
-#   - Капитал (rub_balance) - единый для всех сделок (уже было).
+# ИЗМЕНЕНИЯ vs 8.4:
+#   - АВТООЧИСТКА ЗОМБИ-ПОЗИЦИЙ при старте: удаляются ключи
+#     старого формата (без _long/_short) и позиции по тикерам,
+#     которых нет в текущем торговом списке.
+#   - just_closed: после закрытия позиции в этом прогоне повторный
+#     вход по тому же ключу блокируется до следующего запуска.
+#   - Убран "двойной лог" при signal: теперь одна строка на вход.
 # ============================================================
 
 import os, sys, json, logging, joblib, requests, pickle
@@ -138,9 +140,35 @@ def get_stats_text(ticker, history, now_time):
         f"📅 <b>Симулятор в работе с:</b> {first_trade_str}"
     )
 
+def cleanup_zombies(state, valid_tickers, log):
+    """
+    Удаляет из state['positions'] ключи, которые не соответствуют
+    новому формату TICKER_mode_side, а также позиции по тикерам,
+    которых нет в торговом списке.
+    """
+    to_remove = []
+    for key in list(state["positions"].keys()):
+        parts = key.split("_")
+        if len(parts) != 3 or parts[1] not in ("intraday", "swing") or parts[2] not in ("long", "short"):
+            to_remove.append((key, "старый формат ключа"))
+            continue
+        ticker = parts[0]
+        if ticker not in valid_tickers:
+            to_remove.append((key, f"тикер {ticker} вне торгового списка"))
+
+    for key, reason in to_remove:
+        log.warning(f"🧟 Зомби-позиция удалена: {key} ({reason})")
+        state["positions"].pop(key, None)
+        state.get("cooldown", {}).pop(key, None)
+        state.get("last_h1_candle", {}).pop(key, None)
+
+    if to_remove:
+        log.info(f"Удалено зомби-позиций: {len(to_remove)}")
+    return len(to_remove)
+
 # --- ОСНОВНОЙ ЦИКЛ ---
 def main():
-    log.info("STARTING SIMULATOR v8.4 (SEPARATE MODES)")
+    log.info("STARTING SIMULATOR v8.5 (AUTO-CLEANUP ZOMBIES)")
     config = load_config()
 
     if not BEST_PARAMS_FILE.exists() or not WHITELIST_FILE.exists():
@@ -167,6 +195,9 @@ def main():
     if "last_h1_candle" not in state: state["last_h1_candle"] = {}
     if "cooldown" not in state: state["cooldown"] = {}
 
+    # === АВТООЧИСТКА ЗОМБИ ===
+    cleanup_zombies(state, tickers, log)
+
     if state["positions"]:
         log.info(f"Открытые позиции в стейте: {', '.join(state['positions'].keys())}")
     else:
@@ -185,6 +216,9 @@ def main():
 
     now_klg = now_time.astimezone(KLG_TZ)
     is_trading_hours = (9 <= now_klg.hour < 18)
+
+    # Ключи позиций, которые были закрыты в этом прогоне (запрет повторного входа)
+    just_closed = set()
 
     models = {}
     for mode in ["intraday", "swing"]:
@@ -290,6 +324,7 @@ def main():
                                 continue
 
                             state["positions"].pop(pos_key, None)
+                            just_closed.add(pos_key)
                             log.info(f"Закрытие {pos_key}: {exit_reason}")
 
                             try:
@@ -350,6 +385,11 @@ def main():
 
                     # === ЛОГИКА ВХОДА ===
                     if pos_key not in state["positions"]:
+                        # Запрет повторного входа в том же прогоне после закрытия
+                        if pos_key in just_closed:
+                            log.info(f"{pos_key}: вход заблокирован — позиция закрыта в этом же прогоне")
+                            continue
+
                         if not is_trading_hours: continue
 
                         if pos_key in state["cooldown"]:
@@ -378,64 +418,65 @@ def main():
                                     prob = 1.0 if signal == 1 else 0.0
                             except Exception as e: log.error(f"Pred error {pos_key}: {e}")
 
+                        # Одна строка лога на вход (не дублируем)
                         if signal != 1:
                             log.info(f"{pos_key}: нет сигнала (prob={prob:.2f} < {mode_config['min_prob']:.2f})")
+                            continue
 
                         news_data = news_scores.get(ticker, {})
                         news_score = news_data.get("score", 0.0) if isinstance(news_data, dict) else 0.0
 
-                        if signal == 1:
-                            if state["last_h1_candle"].get(pos_key) == last_candle_time:
-                                log.info(f"{pos_key}: вход заблокирован — сигнал уже подавался на этой H1-свече"); continue
-                            if news_score < mode_config["news_block"]:
-                                log.info(f"{pos_key}: вход заблокирован — новостной фон ({news_score:.2f} < {mode_config['news_block']:.2f})"); continue
+                        if state["last_h1_candle"].get(pos_key) == last_candle_time:
+                            log.info(f"{pos_key}: вход заблокирован — сигнал уже подавался на этой H1-свече"); continue
+                        if news_score < mode_config["news_block"]:
+                            log.info(f"{pos_key}: вход заблокирован — новостной фон ({news_score:.2f} < {mode_config['news_block']:.2f})"); continue
 
-                            trade_cost = current_price * lot
-                            if rub_balance < trade_cost:
-                                log.info(f"{pos_key}: вход заблокирован — не хватает денег (нужно {trade_cost:.2f}, есть {rub_balance:.2f})")
-                                if rub_balance < 100 and not state.get("alert_sent_v3", False):
-                                    send_tg(f"⚠️ <b>ВНИМАНИЕ! ДЕНЬГИ ЗАКОНЧИЛИСЬ</b>\n\nБаланс: {rub_balance:.2f} ₽.")
-                                    state["alert_sent_v3"] = True
-                                continue
+                        trade_cost = current_price * lot
+                        if rub_balance < trade_cost:
+                            log.info(f"{pos_key}: вход заблокирован — не хватает денег (нужно {trade_cost:.2f}, есть {rub_balance:.2f})")
+                            if rub_balance < 100 and not state.get("alert_sent_v3", False):
+                                send_tg(f"⚠️ <b>ВНИМАНИЕ! ДЕНЬГИ ЗАКОНЧИЛИСЬ</b>\n\nБаланс: {rub_balance:.2f} ₽.")
+                                state["alert_sent_v3"] = True
+                            continue
 
-                            try:
-                                open_dir = OrderDirection.ORDER_DIRECTION_BUY if side == "long" else OrderDirection.ORDER_DIRECTION_SELL
-                                client.sandbox.post_sandbox_order(figi=figi, quantity=1, direction=open_dir, account_id=acc_id, order_type=OrderType.ORDER_TYPE_MARKET)
+                        try:
+                            open_dir = OrderDirection.ORDER_DIRECTION_BUY if side == "long" else OrderDirection.ORDER_DIRECTION_SELL
+                            client.sandbox.post_sandbox_order(figi=figi, quantity=1, direction=open_dir, account_id=acc_id, order_type=OrderType.ORDER_TYPE_MARKET)
 
-                                entry_price = current_price
-                                if side == "long":
-                                    tp_price = entry_price * (1 + cfg["params"]["tp_pct"] / 100)
-                                    sl_price = entry_price * (1 - cfg["params"]["sl_pct"] / 100)
-                                else:
-                                    tp_price = entry_price * (1 - cfg["params"]["tp_pct"] / 100)
-                                    sl_price = entry_price * (1 + cfg["params"]["sl_pct"] / 100)
+                            entry_price = current_price
+                            if side == "long":
+                                tp_price = entry_price * (1 + cfg["params"]["tp_pct"] / 100)
+                                sl_price = entry_price * (1 - cfg["params"]["sl_pct"] / 100)
+                            else:
+                                tp_price = entry_price * (1 - cfg["params"]["tp_pct"] / 100)
+                                sl_price = entry_price * (1 + cfg["params"]["sl_pct"] / 100)
 
-                                exit_time = now_time + timedelta(hours=cfg["params"]["time_exit_h"])
-                                rub_balance -= trade_cost
+                            exit_time = now_time + timedelta(hours=cfg["params"]["time_exit_h"])
+                            rub_balance -= trade_cost
 
-                                state["positions"][pos_key] = {
-                                    "side": side, "entry": entry_price, "qty": 1,
-                                    "entry_time": now_time.isoformat(), "entry_prob": prob,
-                                    "entry_features": last_candle[FEATURE_COLS].to_dict(),
-                                    "tp": tp_price, "sl": sl_price,
-                                    "trailing_stop": sl_price,
-                                    "highest": entry_price, "lowest": entry_price,
-                                    "exit_time": exit_time.isoformat(), "figi": figi
-                                }
-                                state["last_h1_candle"][pos_key] = last_candle_time
+                            state["positions"][pos_key] = {
+                                "side": side, "entry": entry_price, "qty": 1,
+                                "entry_time": now_time.isoformat(), "entry_prob": prob,
+                                "entry_features": last_candle[FEATURE_COLS].to_dict(),
+                                "tp": tp_price, "sl": sl_price,
+                                "trailing_stop": sl_price,
+                                "highest": entry_price, "lowest": entry_price,
+                                "exit_time": exit_time.isoformat(), "figi": figi
+                            }
+                            state["last_h1_candle"][pos_key] = last_candle_time
 
-                                history.append({
-                                    "ticker": ticker, "mode": mode, "side": side, "type": "BUY",
-                                    "entry_time": now_time.isoformat(), "entry_price": round(entry_price, 2),
-                                    "entry_prob": round(prob, 4)
-                                })
+                            history.append({
+                                "ticker": ticker, "mode": mode, "side": side, "type": "BUY",
+                                "entry_time": now_time.isoformat(), "entry_price": round(entry_price, 2),
+                                "entry_prob": round(prob, 4)
+                            })
 
-                                direction_ru = "ЛОНГ" if side == "long" else "ШОРТ"
-                                emoji = "🟢" if side == "long" else "🔴"
-                                action = "ПОКУПКА" if side == "long" else "ПРОДАЖА"
+                            direction_ru = "ЛОНГ" if side == "long" else "ШОРТ"
+                            emoji = "🟢" if side == "long" else "🔴"
+                            action = "ПОКУПКА" if side == "long" else "ПРОДАЖА"
 
-                                send_tg(f"{emoji} <b>{action} ({direction_ru}) {ticker} [{mode.upper()}]</b>\nЦена: {entry_price:.2f}₽\nЛот: {lot} шт.\nTP: {tp_price:.2f}₽\nSL: {sl_price:.2f}₽\nВероятность: {prob*100:.0f}%\nОстаток: {rub_balance:.2f}₽\nВремя: {current_klg} КЛГ")
-                            except Exception as e: log.error(f"Open error {pos_key}: {e}")
+                            send_tg(f"{emoji} <b>{action} ({direction_ru}) {ticker} [{mode.upper()}]</b>\nЦена: {entry_price:.2f}₽\nЛот: {lot} шт.\nTP: {tp_price:.2f}₽\nSL: {sl_price:.2f}₽\nВероятность: {prob*100:.0f}%\nОстаток: {rub_balance:.2f}₽\nВремя: {current_klg} КЛГ")
+                        except Exception as e: log.error(f"Open error {pos_key}: {e}")
 
     with open(STATE_FILE, "w") as f: json.dump(state, f, indent=2, default=str)
     with open(HISTORY_FILE, "w") as f: json.dump(history, f, indent=2, default=str)
