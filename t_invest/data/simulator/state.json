@@ -30,9 +30,9 @@
       },
       "tp": 174.6,
       "sl": 183.6,
-      "trailing_stop": 180.1876,
+      "trailing_stop": 179.07,
       "highest": 180.0,
-      "lowest": 177.35,
+      "lowest": 176.25,
       "exit_time": "2026-12-19T09:01:32.293533+00:00",
       "figi": "RU000A106T36"
     },
@@ -68,7 +68,7 @@
       "sl": 178.89,
       "trailing_stop": 178.89,
       "highest": 178.0,
-      "lowest": 177.35,
+      "lowest": 176.25,
       "exit_time": "2026-12-16T14:01:21.996052+00:00",
       "figi": "RU000A106T36"
     }
