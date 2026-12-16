@@ -4721,5 +4721,14 @@
     "pnl_pct": 1.08,
     "pnl_rub": 0.25,
     "balance_after": 9751.55
+  },
+  {
+    "ticker": "DELI",
+    "mode": "intraday",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-16T11:31:09.129541+00:00",
+    "entry_price": 23.15,
+    "entry_prob": 0.5423
   }
 ]
