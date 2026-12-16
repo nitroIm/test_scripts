@@ -4833,5 +4833,31 @@
     "pnl_pct": 3.08,
     "pnl_rub": 5.55,
     "balance_after": 10026.67
+  },
+  {
+    "ticker": "ASTR",
+    "mode": "swing",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-16T13:16:11.159414+00:00",
+    "entry_price": 174.65,
+    "entry_prob": 0.527
+  },
+  {
+    "ticker": "DELI",
+    "mode": "intraday",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-16T13:01:34.355719+00:00",
+    "entry_price": 24.0,
+    "entry_prob": 0.5170973767084661,
+    "exit_time": "2026-12-16T13:16:11.159414+00:00",
+    "exit_price": 23.75,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 0.24,
+    "pnl_pct": 1.04,
+    "pnl_rub": 0.25,
+    "balance_after": 9207.69
   }
 ]
