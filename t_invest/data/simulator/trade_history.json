@@ -4903,5 +4903,22 @@
     "entry_time": "2026-12-16T15:31:20.951221+00:00",
     "entry_price": 23.75,
     "entry_prob": 0.4823
+  },
+  {
+    "ticker": "ASTR",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-16T13:01:34.355719+00:00",
+    "entry_price": 174.45,
+    "entry_prob": 0.5850695080195807,
+    "exit_time": "2026-12-16T15:46:24.136009+00:00",
+    "exit_price": 176.25,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 2.75,
+    "pnl_pct": 1.03,
+    "pnl_rub": 1.8,
+    "balance_after": 9732.2
   }
 ]
