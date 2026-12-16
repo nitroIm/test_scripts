@@ -4643,5 +4643,14 @@
     "entry_time": "2026-12-16T09:01:32.293533+00:00",
     "entry_price": 23.25,
     "entry_prob": 0.4808
+  },
+  {
+    "ticker": "ASTR",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-16T09:16:10.336147+00:00",
+    "entry_price": 179.35,
+    "entry_prob": 0.4895
   }
 ]
