@@ -4695,5 +4695,14 @@
     "entry_time": "2026-12-16T10:01:21.996052+00:00",
     "entry_price": 178.0,
     "entry_prob": 0.4531
+  },
+  {
+    "ticker": "DELI",
+    "mode": "intraday",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-16T10:31:18.841569+00:00",
+    "entry_price": 23.2,
+    "entry_prob": 0.526
   }
 ]
