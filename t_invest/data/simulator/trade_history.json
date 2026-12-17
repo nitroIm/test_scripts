@@ -5060,5 +5060,31 @@
     "entry_time": "2026-12-17T10:16:12.924748+00:00",
     "entry_price": 171.75,
     "entry_prob": 0.47
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "intraday",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-17T07:01:29.394299+00:00",
+    "entry_price": 27.03,
+    "entry_prob": 0.47041099154968763,
+    "exit_time": "2026-12-17T12:46:22.607117+00:00",
+    "exit_price": 26.62,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 5.75,
+    "pnl_pct": 1.52,
+    "pnl_rub": 0.41,
+    "balance_after": 9563.76
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "swing",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-17T12:46:22.607117+00:00",
+    "entry_price": 26.62,
+    "entry_prob": 0.4782
   }
 ]
