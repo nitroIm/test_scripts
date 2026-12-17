@@ -5103,5 +5103,14 @@
     "pnl_pct": 0.12,
     "pnl_rub": 0.2,
     "balance_after": 9709.87
+  },
+  {
+    "ticker": "ASTR",
+    "mode": "intraday",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-17T14:46:17.005490+00:00",
+    "entry_price": 173.9,
+    "entry_prob": 0.5439
   }
 ]
