@@ -4973,5 +4973,22 @@
     "pnl_pct": 1.26,
     "pnl_rub": 0.3,
     "balance_after": 9352.4
+  },
+  {
+    "ticker": "ASTR",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-17T07:01:29.394299+00:00",
+    "entry_price": 174.8,
+    "entry_prob": 0.4856533530063764,
+    "exit_time": "2026-12-17T07:31:22.120171+00:00",
+    "exit_price": 173.0,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 0.5,
+    "pnl_pct": -1.03,
+    "pnl_rub": -1.8,
+    "balance_after": 9881.22
   }
 ]
