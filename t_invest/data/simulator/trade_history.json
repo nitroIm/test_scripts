@@ -4920,5 +4920,58 @@
     "pnl_pct": 1.03,
     "pnl_rub": 1.8,
     "balance_after": 9732.2
+  },
+  {
+    "ticker": "ASTR",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-17T07:01:29.394299+00:00",
+    "entry_price": 174.8,
+    "entry_prob": 0.4857
+  },
+  {
+    "ticker": "ASTR",
+    "mode": "intraday",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-17T07:01:29.394299+00:00",
+    "entry_price": 174.8,
+    "entry_prob": 0.4524
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-17T07:01:29.394299+00:00",
+    "entry_price": 27.03,
+    "entry_prob": 0.4665
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "intraday",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-17T07:01:29.394299+00:00",
+    "entry_price": 27.03,
+    "entry_prob": 0.4704
+  },
+  {
+    "ticker": "DELI",
+    "mode": "intraday",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-16T15:31:20.951221+00:00",
+    "entry_price": 23.75,
+    "entry_prob": 0.48227502850442844,
+    "exit_time": "2026-12-17T07:01:29.394299+00:00",
+    "exit_price": 23.45,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 15.5,
+    "pnl_pct": 1.26,
+    "pnl_rub": 0.3,
+    "balance_after": 9352.4
   }
 ]
