@@ -5294,5 +5294,22 @@
     "entry_time": "2026-12-18T11:46:31.066047+00:00",
     "entry_price": 169.3,
     "entry_prob": 0.4861
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-18T08:01:36.531658+00:00",
+    "entry_price": 26.42,
+    "entry_prob": 0.46571212999973793,
+    "exit_time": "2026-12-18T12:01:27.922168+00:00",
+    "exit_price": 26.07,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 4.0,
+    "pnl_pct": -1.32,
+    "pnl_rub": -0.35,
+    "balance_after": 9371.93
   }
 ]
