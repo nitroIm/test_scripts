@@ -5225,5 +5225,22 @@
     "pnl_pct": -1.14,
     "pnl_rub": -1.95,
     "balance_after": 9710.96
+  },
+  {
+    "ticker": "ASTR",
+    "mode": "swing",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-16T13:16:11.159414+00:00",
+    "entry_price": 174.65,
+    "entry_prob": 0.5269968495214119,
+    "exit_time": "2026-12-18T10:31:41.699163+00:00",
+    "exit_price": 169.4,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 45.26,
+    "pnl_pct": 3.01,
+    "pnl_rub": 5.25,
+    "balance_after": 9890.63
   }
 ]
