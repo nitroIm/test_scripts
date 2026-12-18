@@ -211,7 +211,7 @@
       "tp": 181.872,
       "sl": 165.032,
       "trailing_stop": 165.032,
-      "highest": 168.4,
+      "highest": 168.55,
       "lowest": 168.4,
       "exit_time": "2026-12-20T11:16:08.162235+00:00",
       "figi": "RU000A106T36"
@@ -256,7 +256,6 @@
     "WUSH_swing_long": "2026-12-18T07:00:00+00:00"
   },
   "cooldown": {
-    "WUSH_intraday_short": "2026-12-18T11:16:22.764116+00:00",
     "ASTR_intraday_long": "2026-12-18T11:31:30.841203+00:00"
   },
   "deposit_v3": true,
