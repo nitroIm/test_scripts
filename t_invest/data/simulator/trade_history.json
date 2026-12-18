@@ -5208,5 +5208,22 @@
     "entry_time": "2026-12-18T08:01:36.531658+00:00",
     "entry_price": 26.42,
     "entry_prob": 0.4626
+  },
+  {
+    "ticker": "ASTR",
+    "mode": "swing",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-17T10:16:12.924748+00:00",
+    "entry_price": 171.75,
+    "entry_prob": 0.47,
+    "exit_time": "2026-12-18T10:01:33.917582+00:00",
+    "exit_price": 169.8,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 23.76,
+    "pnl_pct": -1.14,
+    "pnl_rub": -1.95,
+    "balance_after": 9710.96
   }
 ]
