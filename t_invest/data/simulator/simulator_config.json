@@ -1,7 +1,7 @@
 {
   "intraday": {
-    "min_prob": 0.51,
-    "trail_mult": 1.4,
+    "min_prob": 0.53,
+    "trail_mult": 1.5,
     "news_block": -0.5,
     "starvation_count": 0,
     "last_crush_alert": 0,
@@ -12,7 +12,7 @@
     "min_prob": 0.45,
     "trail_mult": 0.8,
     "news_block": -0.5,
-    "starvation_count": 1,
+    "starvation_count": 0,
     "last_crush_alert": 0,
     "last_loss_alert": 0,
     "last_model": "model_logreg"
