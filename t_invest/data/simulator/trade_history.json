@@ -5397,5 +5397,22 @@
     "pnl_pct": -1.06,
     "pnl_rub": -1.8,
     "balance_after": 9371.04
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "swing",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-17T12:46:22.607117+00:00",
+    "entry_price": 26.62,
+    "entry_prob": 0.47824175069150326,
+    "exit_time": "2026-12-18T14:16:16.601020+00:00",
+    "exit_price": 24.49,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 25.5,
+    "pnl_pct": 8.0,
+    "pnl_rub": 2.13,
+    "balance_after": 9399.53
   }
 ]
