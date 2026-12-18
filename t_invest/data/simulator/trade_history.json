@@ -5414,5 +5414,14 @@
     "pnl_pct": 8.0,
     "pnl_rub": 2.13,
     "balance_after": 9399.53
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "swing",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-18T14:31:17.187274+00:00",
+    "entry_price": 24.68,
+    "entry_prob": 0.9467
   }
 ]
