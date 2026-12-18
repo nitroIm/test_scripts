@@ -5363,5 +5363,39 @@
     "entry_time": "2026-12-18T13:46:25.628289+00:00",
     "entry_price": 24.68,
     "entry_prob": 0.5411
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-18T12:46:10.471058+00:00",
+    "entry_price": 25.21,
+    "entry_prob": 0.6161408585241811,
+    "exit_time": "2026-12-18T14:01:37.316647+00:00",
+    "exit_price": 24.57,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 1.26,
+    "pnl_pct": -2.54,
+    "pnl_rub": -0.64,
+    "balance_after": 9203.54
+  },
+  {
+    "ticker": "ASTR",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-18T11:46:31.066047+00:00",
+    "entry_price": 169.3,
+    "entry_prob": 0.4861265003794509,
+    "exit_time": "2026-12-18T14:01:37.316647+00:00",
+    "exit_price": 167.5,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 2.25,
+    "pnl_pct": -1.06,
+    "pnl_rub": -1.8,
+    "balance_after": 9371.04
   }
 ]
