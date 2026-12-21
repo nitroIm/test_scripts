@@ -150,7 +150,6 @@
     "MGNT_intraday_short": "2026-12-21T12:00:00+00:00"
   },
   "cooldown": {
-    "WUSH_swing_short": "2026-12-21T15:01:42.111006+00:00",
     "WUSH_swing_long": "2026-12-21T15:46:20.563615+00:00"
   },
   "deposit_v3": true,
