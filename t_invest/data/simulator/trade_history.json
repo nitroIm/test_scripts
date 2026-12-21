@@ -5589,5 +5589,22 @@
     "entry_time": "2026-12-21T08:46:21.904132+00:00",
     "entry_price": 1552.0,
     "entry_prob": 0.5043
+  },
+  {
+    "ticker": "MGNT",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-21T07:31:29.706833+00:00",
+    "entry_price": 1553.5,
+    "entry_prob": 0.5740560480612013,
+    "exit_time": "2026-12-21T10:01:26.300863+00:00",
+    "exit_price": 1537.5,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 2.5,
+    "pnl_pct": -1.03,
+    "pnl_rub": -16.0,
+    "balance_after": 10899.31
   }
 ]
