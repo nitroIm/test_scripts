@@ -221,9 +221,7 @@
     "MGNT_intraday_long": "2026-12-21T07:00:00+00:00",
     "MGNT_intraday_short": "2026-12-21T08:00:00+00:00"
   },
-  "cooldown": {
-    "MGNT_intraday_long": "2026-12-21T10:31:26.300863+00:00"
-  },
+  "cooldown": {},
   "deposit_v3": true,
   "alert_sent_v3": false
 }
