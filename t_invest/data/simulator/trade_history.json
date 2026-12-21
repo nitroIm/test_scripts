@@ -5527,5 +5527,22 @@
     "pnl_pct": -2.66,
     "pnl_rub": -42.5,
     "balance_after": 9368.03
+  },
+  {
+    "ticker": "MGNT",
+    "mode": "swing",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-21T07:01:27.521951+00:00",
+    "entry_price": 1596.0,
+    "entry_prob": 0.46397926439367854,
+    "exit_time": "2026-12-21T08:01:24.112496+00:00",
+    "exit_price": 1545.5,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 1.0,
+    "pnl_pct": 3.16,
+    "pnl_rub": 50.5,
+    "balance_after": 11011.97
   }
 ]
