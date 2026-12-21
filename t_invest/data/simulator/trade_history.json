@@ -5432,5 +5432,57 @@
     "entry_time": "2026-12-18T14:46:26.833365+00:00",
     "entry_price": 24.57,
     "entry_prob": 0.5615
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-18T14:46:26.833365+00:00",
+    "entry_price": 24.57,
+    "entry_prob": 0.5615457240708049,
+    "exit_time": "2026-12-21T07:01:27.521951+00:00",
+    "exit_price": 24.51,
+    "reason": "TIME_EXIT",
+    "duration_hours": 64.25,
+    "pnl_pct": -0.24,
+    "pnl_rub": -0.06,
+    "balance_after": 9370.82
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "swing",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-18T14:31:17.187274+00:00",
+    "entry_price": 24.68,
+    "entry_prob": 0.9466994516193932,
+    "exit_time": "2026-12-21T07:01:27.521951+00:00",
+    "exit_price": 24.51,
+    "reason": "TIME_EXIT",
+    "duration_hours": 64.5,
+    "pnl_pct": 0.69,
+    "pnl_rub": 0.17,
+    "balance_after": 9395.67
+  },
+  {
+    "ticker": "MGNT",
+    "mode": "swing",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-21T07:01:27.521951+00:00",
+    "entry_price": 1596.0,
+    "entry_prob": 0.5103
+  },
+  {
+    "ticker": "MGNT",
+    "mode": "swing",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-21T07:01:27.521951+00:00",
+    "entry_price": 1596.0,
+    "entry_prob": 0.464
   }
 ]
