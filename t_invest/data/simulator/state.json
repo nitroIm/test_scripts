@@ -30,8 +30,8 @@
       },
       "tp": 23.5252,
       "sl": 22.3832,
-      "trailing_stop": 22.3832,
-      "highest": 23.02,
+      "trailing_stop": 22.526079999999997,
+      "highest": 23.08,
       "lowest": 22.84,
       "exit_time": "2026-12-24T07:01:45.183716+00:00",
       "figi": "TCS00A105EX7"
@@ -113,9 +113,7 @@
     "MGNT_intraday_long": "2026-12-21T07:00:00+00:00",
     "MGNT_intraday_short": "2026-12-22T07:00:00+00:00"
   },
-  "cooldown": {
-    "MGNT_swing_long": "2026-12-22T08:01:45.183716+00:00"
-  },
+  "cooldown": {},
   "deposit_v3": true,
   "alert_sent_v3": false
 }
