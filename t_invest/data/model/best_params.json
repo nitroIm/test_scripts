@@ -1,54 +1,54 @@
 {
   "trainer_version": "7.4-online-custom-180d",
-  "updated_at": "2026-12-21T06:31:31.006068+00:00",
+  "updated_at": "2026-12-22T06:31:23.389989+00:00",
   "long_tickers": [
     "LSRG",
     "WUSH",
     "SMLT",
-    "VKCO",
-    "MGNT"
+    "MGNT",
+    "VKCO"
   ],
   "short_tickers": [
     "LSRG",
     "WUSH",
     "SMLT",
-    "VKCO",
-    "MGNT"
+    "MGNT",
+    "VKCO"
   ],
   "intraday": {
     "long": {
       "params": {
-        "tp_pct": 1.5,
-        "sl_pct": 1.0,
-        "time_exit_h": 4,
+        "tp_pct": 1.0,
+        "sl_pct": 0.5,
+        "time_exit_h": 8,
         "model_type": "logreg"
       },
       "metrics": {
-        "trades": 538,
-        "pnl": 1.6,
-        "winrate": 0.4944,
-        "max_dd": -8.71,
-        "score": 0.18
+        "trades": 491,
+        "pnl": -1.35,
+        "winrate": 0.4501,
+        "max_dd": -8.01,
+        "score": -0.17
       },
       "model_path": "t_invest/data/model/best_intraday_long.pkl",
       "source": "model_logreg"
     },
     "short": {
       "params": {
-        "tp_pct": 1.0,
-        "sl_pct": 0.5,
-        "time_exit_h": 4,
-        "model_type": "xgb"
+        "tp_pct": 2.0,
+        "sl_pct": 1.0,
+        "time_exit_h": 8,
+        "model_type": "logreg"
       },
       "metrics": {
-        "trades": 336,
-        "pnl": 10.89,
-        "winrate": 0.5179,
-        "max_dd": -1.72,
-        "score": 6.33
+        "trades": 360,
+        "pnl": 12.06,
+        "winrate": 0.5056,
+        "max_dd": -9.83,
+        "score": 1.23
       },
       "model_path": "t_invest/data/model/best_intraday_short.pkl",
-      "source": "model_xgb"
+      "source": "model_logreg"
     }
   },
   "swing": {
@@ -56,15 +56,15 @@
       "params": {
         "tp_pct": 3.0,
         "sl_pct": 2.0,
-        "time_exit_h": 24,
+        "time_exit_h": 48,
         "model_type": "logreg"
       },
       "metrics": {
-        "trades": 158,
-        "pnl": -2.95,
-        "winrate": 0.4177,
-        "max_dd": -7.1,
-        "score": -0.42
+        "trades": 122,
+        "pnl": 4.52,
+        "winrate": 0.4918,
+        "max_dd": -5.15,
+        "score": 0.88
       },
       "model_path": "t_invest/data/model/best_swing_long.pkl",
       "source": "model_logreg"
@@ -77,19 +77,19 @@
         "model_type": "logreg"
       },
       "metrics": {
-        "trades": 121,
-        "pnl": 9.61,
-        "winrate": 0.5785,
-        "max_dd": -11.01,
-        "score": 0.87
+        "trades": 124,
+        "pnl": 11.09,
+        "winrate": 0.5806,
+        "max_dd": -11.54,
+        "score": 0.96
       },
       "model_path": "t_invest/data/model/best_swing_short.pkl",
       "source": "model_logreg"
     }
   },
   "stats": {
-    "total_rows": 16546,
-    "elapsed_seconds": 50,
+    "total_rows": 16547,
+    "elapsed_seconds": 40,
     "fetch_errors": 0
   }
 }
