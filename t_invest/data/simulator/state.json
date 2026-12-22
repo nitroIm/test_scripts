@@ -31,7 +31,7 @@
       "tp": 23.5252,
       "sl": 22.3832,
       "trailing_stop": 22.3832,
-      "highest": 23.0,
+      "highest": 23.02,
       "lowest": 22.84,
       "exit_time": "2026-12-24T07:01:45.183716+00:00",
       "figi": "TCS00A105EX7"
@@ -68,7 +68,7 @@
       "sl": 1488.235,
       "trailing_stop": 1488.235,
       "highest": 1473.5,
-      "lowest": 1473.5,
+      "lowest": 1469.0,
       "exit_time": "2026-12-22T15:16:14.576609+00:00",
       "figi": "BBG004RVFCY3"
     }
