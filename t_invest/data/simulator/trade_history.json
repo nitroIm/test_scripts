@@ -5796,5 +5796,14 @@
     "entry_time": "2026-12-22T11:01:40.311212+00:00",
     "entry_price": 23.13,
     "entry_prob": 0.6172
+  },
+  {
+    "ticker": "MGNT",
+    "mode": "swing",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-22T12:31:14.021310+00:00",
+    "entry_price": 1456.0,
+    "entry_prob": 0.491
   }
 ]
