@@ -5856,5 +5856,14 @@
     "pnl_pct": 3.37,
     "pnl_rub": 0.77,
     "balance_after": 13872.44
+  },
+  {
+    "ticker": "MGNT",
+    "mode": "intraday",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-22T13:31:23.501365+00:00",
+    "entry_price": 1465.0,
+    "entry_prob": 0.5779
   }
 ]
