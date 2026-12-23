@@ -5935,5 +5935,31 @@
     "entry_time": "2026-12-23T07:01:24.425396+00:00",
     "entry_price": 23.5,
     "entry_prob": 0.5499
+  },
+  {
+    "ticker": "IVAT",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-23T07:16:32.257350+00:00",
+    "entry_price": 47.05,
+    "entry_prob": 0.548
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-23T07:01:24.425396+00:00",
+    "entry_price": 23.5,
+    "entry_prob": 0.5498566612793546,
+    "exit_time": "2026-12-23T07:16:32.257350+00:00",
+    "exit_price": 23.32,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 0.25,
+    "pnl_pct": -0.77,
+    "pnl_rub": -0.18,
+    "balance_after": 10810.18
   }
 ]
