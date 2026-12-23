@@ -9,10 +9,10 @@
     "last_model": "model_logreg"
   },
   "swing": {
-    "min_prob": 0.45,
+    "min_prob": 0.43,
     "trail_mult": 1.2,
     "news_block": -0.5,
-    "starvation_count": 1,
+    "starvation_count": 0,
     "last_crush_alert": 0,
     "last_loss_alert": 0,
     "last_model": "model_catboost"
