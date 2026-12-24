@@ -6369,5 +6369,23 @@
     "pnl_pct": 1.1,
     "pnl_rub": 0.2,
     "balance_after": 10869.21
+  },
+  {
+    "ticker": "UWGN",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-24T11:46:17.878364+00:00",
+    "entry_price": 18.0,
+    "entry_prob": 0.7685
+  },
+  {
+    "ticker": "IVAT",
+    "mode": "swing",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-24T11:46:17.878364+00:00",
+    "entry_price": 54.35,
+    "entry_prob": 0.7581
   }
 ]
