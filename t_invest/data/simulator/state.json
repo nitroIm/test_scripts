@@ -176,7 +176,7 @@
       "sl": 18.4022,
       "trailing_stop": 18.4022,
       "highest": 18.22,
-      "lowest": 18.2,
+      "lowest": 18.18,
       "exit_time": "2026-12-24T19:46:23.333267+00:00",
       "figi": "TCS90A0JVBT9"
     },
@@ -284,7 +284,7 @@
       "sl": 53.5805,
       "trailing_stop": 53.5805,
       "highest": 53.05,
-      "lowest": 53.05,
+      "lowest": 52.7,
       "exit_time": "2026-12-24T20:31:23.203728+00:00",
       "figi": "TCS00A108GD8"
     },
@@ -320,7 +320,7 @@
       "sl": 23.8461,
       "trailing_stop": 23.8461,
       "highest": 23.61,
-      "lowest": 23.61,
+      "lowest": 23.49,
       "exit_time": "2026-12-24T20:31:23.203728+00:00",
       "figi": "TCS00A105EX7"
     }
