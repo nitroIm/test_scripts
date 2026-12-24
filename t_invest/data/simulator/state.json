@@ -66,9 +66,9 @@
       },
       "tp": 23.0763,
       "sl": 24.5037,
-      "trailing_stop": 23.7568,
+      "trailing_stop": 23.746560000000002,
       "highest": 23.79,
-      "lowest": 23.2,
+      "lowest": 23.19,
       "exit_time": "2026-12-25T15:31:20.266529+00:00",
       "figi": "TCS00A105EX7"
     },
@@ -176,7 +176,7 @@
       "sl": 23.6239,
       "trailing_stop": 23.6239,
       "highest": 23.39,
-      "lowest": 23.22,
+      "lowest": 23.19,
       "exit_time": "2026-12-24T22:16:19.216324+00:00",
       "figi": "TCS00A105EX7"
     },
@@ -320,7 +320,7 @@
       "sl": 54.742000000000004,
       "trailing_stop": 54.742000000000004,
       "highest": 54.2,
-      "lowest": 54.2,
+      "lowest": 54.1,
       "exit_time": "2026-12-25T03:31:26.098872+00:00",
       "figi": "TCS00A108GD8"
     }
@@ -370,8 +370,7 @@
     "UWGN_swing_long": "2026-12-24T07:00:00+00:00"
   },
   "cooldown": {
-    "MGNT_intraday_short": "2026-12-22T16:01:20.266529+00:00",
-    "IVAT_intraday_long": "2026-12-24T15:46:13.242039+00:00"
+    "MGNT_intraday_short": "2026-12-22T16:01:20.266529+00:00"
   },
   "deposit_v3": true,
   "alert_sent_v3": false
