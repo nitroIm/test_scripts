@@ -6179,5 +6179,23 @@
     "entry_time": "2026-12-24T08:16:15.243334+00:00",
     "entry_price": 23.47,
     "entry_prob": 0.5001
+  },
+  {
+    "ticker": "IVAT",
+    "mode": "intraday",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-24T08:31:23.203728+00:00",
+    "entry_price": 53.05,
+    "entry_prob": 0.5777
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "intraday",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-24T08:31:23.203728+00:00",
+    "entry_price": 23.61,
+    "entry_prob": 0.5836
   }
 ]
