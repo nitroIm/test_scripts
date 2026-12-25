@@ -119,11 +119,8 @@
   },
   "cooldown": {
     "MGNT_intraday_short": "2026-12-22T16:01:20.266529+00:00",
-    "WUSH_intraday_short": "2026-12-25T07:31:41.020694+00:00",
     "WUSH_swing_short": "2026-12-25T08:01:41.020694+00:00",
-    "IVAT_intraday_short": "2026-12-25T07:31:41.020694+00:00",
-    "IVAT_swing_short": "2026-12-25T08:01:41.020694+00:00",
-    "UWGN_intraday_short": "2026-12-25T07:31:41.020694+00:00"
+    "IVAT_swing_short": "2026-12-25T08:01:41.020694+00:00"
   },
   "deposit_v3": true,
   "alert_sent_v3": false
