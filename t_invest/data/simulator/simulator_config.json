@@ -1,6 +1,6 @@
 {
   "intraday": {
-    "min_prob": 0.47,
+    "min_prob": 0.49,
     "trail_mult": 1.5,
     "news_block": -0.5,
     "starvation_count": 0,
