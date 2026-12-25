@@ -6733,5 +6733,14 @@
     "pnl_pct": 2.32,
     "pnl_rub": 1.4,
     "balance_after": 11019.78
+  },
+  {
+    "ticker": "IVAT",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-25T15:31:24.596420+00:00",
+    "entry_price": 58.55,
+    "entry_prob": "0.5726"
   }
 ]
