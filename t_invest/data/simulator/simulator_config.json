@@ -1,6 +1,6 @@
 {
   "intraday": {
-    "min_prob": 0.51,
+    "min_prob": 0.53,
     "trail_mult": 1.5,
     "news_block": -0.5,
     "starvation_count": 0,
@@ -9,10 +9,10 @@
     "last_model": "model_xgb"
   },
   "swing": {
-    "min_prob": 0.45,
+    "min_prob": 0.43,
     "trail_mult": 1.2,
     "news_block": -0.5,
-    "starvation_count": 1,
+    "starvation_count": 0,
     "last_crush_alert": 0,
     "last_loss_alert": 0,
     "last_model": "model_lgbm"
