@@ -6602,5 +6602,31 @@
     "pnl_pct": -1.98,
     "pnl_rub": -0.36,
     "balance_after": 11144.92
+  },
+  {
+    "ticker": "UWGN",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-25T07:16:22.627612+00:00",
+    "entry_price": 18.48,
+    "entry_prob": "0.5921"
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-24T08:16:15.243334+00:00",
+    "entry_price": 23.47,
+    "entry_prob": 0.5001257726774732,
+    "exit_time": "2026-12-25T07:16:22.627612+00:00",
+    "exit_price": 24.19,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 23.0,
+    "pnl_pct": 3.07,
+    "pnl_rub": 0.72,
+    "balance_after": 10802.64
   }
 ]
