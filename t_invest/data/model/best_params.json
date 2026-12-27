@@ -1,95 +1,95 @@
 {
   "trainer_version": "7.4-online-custom-180d",
-  "updated_at": "2026-12-26T06:31:43.538466+00:00",
+  "updated_at": "2026-12-27T06:31:39.385348+00:00",
   "long_tickers": [
     "IVAT",
-    "LSRG",
     "WUSH",
     "SMLT",
-    "UWGN"
+    "UWGN",
+    "ETLN"
   ],
   "short_tickers": [
     "IVAT",
-    "LSRG",
     "WUSH",
     "SMLT",
-    "UWGN"
+    "UWGN",
+    "ETLN"
   ],
   "intraday": {
     "long": {
       "params": {
         "tp_pct": 2.0,
         "sl_pct": 1.0,
-        "time_exit_h": 12,
-        "model_type": "xgb"
+        "time_exit_h": 4,
+        "model_type": "rf"
       },
       "metrics": {
-        "trades": 344,
-        "pnl": 3.7,
-        "winrate": 0.468,
-        "max_dd": -6.16,
-        "score": 0.6
+        "trades": 457,
+        "pnl": 1.57,
+        "winrate": 0.4792,
+        "max_dd": -7.5,
+        "score": 0.21
       },
       "model_path": "t_invest/data/model/best_intraday_long.pkl",
-      "source": "model_xgb"
+      "source": "model_rf"
     },
     "short": {
       "params": {
         "tp_pct": 1.0,
         "sl_pct": 1.0,
         "time_exit_h": 12,
-        "model_type": "lgbm"
+        "model_type": "rf"
       },
       "metrics": {
-        "trades": 502,
-        "pnl": 7.82,
-        "winrate": 0.5578,
-        "max_dd": -11.19,
-        "score": 0.7
+        "trades": 498,
+        "pnl": 7.39,
+        "winrate": 0.5542,
+        "max_dd": -8.42,
+        "score": 0.88
       },
       "model_path": "t_invest/data/model/best_intraday_short.pkl",
-      "source": "model_lgbm"
+      "source": "model_rf"
     }
   },
   "swing": {
     "long": {
       "params": {
-        "tp_pct": 5.0,
-        "sl_pct": 3.0,
-        "time_exit_h": 24,
-        "model_type": "lgbm"
-      },
-      "metrics": {
-        "trades": 131,
-        "pnl": 0.14,
-        "winrate": 0.4656,
-        "max_dd": -6.94,
-        "score": 0.02
-      },
-      "model_path": "t_invest/data/model/best_swing_long.pkl",
-      "source": "model_lgbm"
-    },
-    "short": {
-      "params": {
-        "tp_pct": 3.0,
-        "sl_pct": 3.0,
-        "time_exit_h": 24,
+        "tp_pct": 8.0,
+        "sl_pct": 2.0,
+        "time_exit_h": 48,
         "model_type": "catboost"
       },
       "metrics": {
-        "trades": 159,
-        "pnl": 8.98,
-        "winrate": 0.5723,
-        "max_dd": -7.0,
-        "score": 1.28
+        "trades": 89,
+        "pnl": 3.27,
+        "winrate": 0.3708,
+        "max_dd": -7.18,
+        "score": 0.46
+      },
+      "model_path": "t_invest/data/model/best_swing_long.pkl",
+      "source": "model_catboost"
+    },
+    "short": {
+      "params": {
+        "tp_pct": 5.0,
+        "sl_pct": 3.0,
+        "time_exit_h": 48,
+        "model_type": "lgbm"
+      },
+      "metrics": {
+        "trades": 103,
+        "pnl": 7.8,
+        "winrate": 0.4951,
+        "max_dd": -9.61,
+        "score": 0.81
       },
       "model_path": "t_invest/data/model/best_swing_short.pkl",
-      "source": "model_catboost"
+      "source": "model_lgbm"
     }
   },
   "stats": {
-    "total_rows": 16406,
-    "elapsed_seconds": 55,
+    "total_rows": 16473,
+    "elapsed_seconds": 35,
     "fetch_errors": 0
   }
 }
