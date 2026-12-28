@@ -7202,5 +7202,14 @@
     "entry_time": "2026-12-28T12:01:36.150332+00:00",
     "entry_price": 25.55,
     "entry_prob": "0.6455"
+  },
+  {
+    "ticker": "SPBE",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-28T12:16:30.161256+00:00",
+    "entry_price": 127.2,
+    "entry_prob": "0.6296"
   }
 ]
