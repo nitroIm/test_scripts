@@ -68,7 +68,7 @@
       "sl": 18.4224,
       "trailing_stop": 18.4224,
       "highest": 18.24,
-      "lowest": 18.16,
+      "lowest": 18.14,
       "exit_time": "2026-12-28T21:31:36.602626+00:00",
       "figi": "TCS90A0JVBT9"
     },
@@ -337,7 +337,6 @@
   },
   "cooldown": {
     "MGNT_intraday_short": "2026-12-22T16:01:20.266529+00:00",
-    "IVAT_intraday_long": "2026-12-28T14:31:42.663543+00:00",
     "IVAT_swing_long": "2026-12-28T15:16:30.058682+00:00",
     "WUSH_intraday_long": "2026-12-28T14:46:30.058682+00:00"
   },
