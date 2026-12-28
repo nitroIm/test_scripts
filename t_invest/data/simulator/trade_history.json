@@ -7220,5 +7220,14 @@
     "entry_time": "2026-12-28T12:31:30.652772+00:00",
     "entry_price": 126.2,
     "entry_prob": 0.48
+  },
+  {
+    "ticker": "IVAT",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-28T13:01:29.943836+00:00",
+    "entry_price": 55.15,
+    "entry_prob": "0.7267"
   }
 ]
