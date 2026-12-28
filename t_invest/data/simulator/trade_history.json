@@ -7080,5 +7080,40 @@
     "pnl_pct": -1.42,
     "pnl_rub": -0.8,
     "balance_after": 10651.04
+  },
+  {
+    "ticker": "IVAT",
+    "mode": "swing",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-28T07:46:27.238665+00:00",
+    "entry_price": 56.15,
+    "entry_prob": 0.5,
+    "exit_time": "2026-12-28T10:31:23.648829+00:00",
+    "exit_price": 54.75,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 2.75,
+    "pnl_pct": -2.49,
+    "pnl_rub": -1.4,
+    "balance_after": 10705.7
+  },
+  {
+    "ticker": "SPBE",
+    "mode": "intraday",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-28T10:31:23.648829+00:00",
+    "entry_price": 128.8,
+    "entry_prob": 0.6217
+  },
+  {
+    "ticker": "SPBE",
+    "mode": "swing",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-28T10:31:23.648829+00:00",
+    "entry_price": 128.8,
+    "entry_prob": "0.5528"
   }
 ]
