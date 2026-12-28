@@ -7019,5 +7019,40 @@
     "entry_time": "2026-12-28T09:31:36.602626+00:00",
     "entry_price": 18.24,
     "entry_prob": 0.5925
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-28T10:01:29.329840+00:00",
+    "entry_price": 25.4,
+    "entry_prob": "0.7507"
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "swing",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-28T07:16:13.576580+00:00",
+    "entry_price": 26.02,
+    "entry_prob": 0.41,
+    "exit_time": "2026-12-28T10:01:29.329840+00:00",
+    "exit_price": 25.4,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 2.75,
+    "pnl_pct": -2.38,
+    "pnl_rub": -0.62,
+    "balance_after": 10742.65
+  },
+  {
+    "ticker": "SPBE",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-28T10:01:29.329840+00:00",
+    "entry_price": 128.6,
+    "entry_prob": "0.7227"
   }
 ]
