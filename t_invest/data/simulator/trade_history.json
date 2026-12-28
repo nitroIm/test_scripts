@@ -7054,5 +7054,31 @@
     "entry_time": "2026-12-28T10:01:29.329840+00:00",
     "entry_price": 128.6,
     "entry_prob": "0.7227"
+  },
+  {
+    "ticker": "UWGN",
+    "mode": "swing",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-28T10:16:22.239045+00:00",
+    "entry_price": 18.26,
+    "entry_prob": 0.46
+  },
+  {
+    "ticker": "IVAT",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-28T09:01:35.838086+00:00",
+    "entry_price": 56.25,
+    "entry_prob": "0.66386414",
+    "exit_time": "2026-12-28T10:16:22.239045+00:00",
+    "exit_price": 55.45,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 1.25,
+    "pnl_pct": -1.42,
+    "pnl_rub": -0.8,
+    "balance_after": 10651.04
   }
 ]
