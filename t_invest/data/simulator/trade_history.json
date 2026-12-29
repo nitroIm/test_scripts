@@ -7645,5 +7645,22 @@
     "pnl_pct": -1.19,
     "pnl_rub": -1.5,
     "balance_after": 10830.27
+  },
+  {
+    "ticker": "IVAT",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-29T09:01:34.914305+00:00",
+    "entry_price": 57.95,
+    "entry_prob": 0.45,
+    "exit_time": "2026-12-29T09:42:08.592974+00:00",
+    "exit_price": 59.8,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 0.68,
+    "pnl_pct": 3.19,
+    "pnl_rub": 1.85,
+    "balance_after": 10638.01
   }
 ]
