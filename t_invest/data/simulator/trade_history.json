@@ -7741,5 +7741,22 @@
     "entry_time": "2026-12-29T11:16:18.454432+00:00",
     "entry_price": 58.15,
     "entry_prob": 0.4942
+  },
+  {
+    "ticker": "IVAT",
+    "mode": "intraday",
+    "side": "short",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-29T11:16:18.454432+00:00",
+    "entry_price": 58.15,
+    "entry_prob": 0.4941506878471374,
+    "exit_time": "2026-12-29T11:31:22.559604+00:00",
+    "exit_price": 58.8,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 0.25,
+    "pnl_pct": -1.12,
+    "pnl_rub": -0.65,
+    "balance_after": 10941.47
   }
 ]
