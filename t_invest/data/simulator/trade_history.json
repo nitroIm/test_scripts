@@ -7819,5 +7819,14 @@
     "entry_time": "2026-12-29T13:16:16.678060+00:00",
     "entry_price": 59.55,
     "entry_prob": 0.6335
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-29T14:16:22.792978+00:00",
+    "entry_price": 25.3,
+    "entry_prob": 0.64
   }
 ]
