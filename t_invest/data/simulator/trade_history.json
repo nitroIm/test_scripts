@@ -7444,5 +7444,23 @@
     "pnl_pct": -2.3,
     "pnl_rub": -0.42,
     "balance_after": 10601.0
+  },
+  {
+    "ticker": "IVAT",
+    "mode": "swing",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-29T08:01:34.898853+00:00",
+    "entry_price": 55.0,
+    "entry_prob": 0.5507
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-29T08:01:34.898853+00:00",
+    "entry_price": 25.19,
+    "entry_prob": 0.53
   }
 ]
