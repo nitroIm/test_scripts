@@ -7828,5 +7828,22 @@
     "entry_time": "2026-12-29T14:16:22.792978+00:00",
     "entry_price": 25.3,
     "entry_prob": 0.64
+  },
+  {
+    "ticker": "SPBE",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-29T07:46:14.571560+00:00",
+    "entry_price": 125.7,
+    "entry_prob": 0.45,
+    "exit_time": "2026-12-29T15:01:36.654087+00:00",
+    "exit_price": 128.8,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 7.26,
+    "pnl_pct": 2.47,
+    "pnl_rub": 3.1,
+    "balance_after": 10953.13
   }
 ]
