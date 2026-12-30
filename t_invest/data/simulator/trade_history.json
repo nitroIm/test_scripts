@@ -8279,5 +8279,48 @@
     "entry_time": "2026-12-30T14:01:35.665266+00:00",
     "entry_price": 657.0,
     "entry_prob": 0.5182
+  },
+  {
+    "ticker": "ASTR",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-30T12:01:27.473420+00:00",
+    "entry_price": 172.15,
+    "entry_prob": 0.48189746695093494,
+    "exit_time": "2026-12-30T14:16:06.365257+00:00",
+    "exit_price": 171.0,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 2.24,
+    "pnl_pct": -0.67,
+    "pnl_rub": -1.15,
+    "balance_after": 11206.79
+  },
+  {
+    "ticker": "LSRG",
+    "mode": "intraday",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-30T14:01:35.665266+00:00",
+    "entry_price": 657.0,
+    "entry_prob": 0.5182215064636212,
+    "exit_time": "2026-12-30T14:16:06.365257+00:00",
+    "exit_price": 648.2,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 0.24,
+    "pnl_pct": 1.34,
+    "pnl_rub": 8.8,
+    "balance_after": 11872.59
+  },
+  {
+    "ticker": "LSRG",
+    "mode": "swing",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-30T14:16:06.365257+00:00",
+    "entry_price": 648.2,
+    "entry_prob": 0.475
   }
 ]
