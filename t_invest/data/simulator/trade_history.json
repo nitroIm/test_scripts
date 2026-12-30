@@ -8184,5 +8184,39 @@
     "pnl_pct": 1.03,
     "pnl_rub": 0.65,
     "balance_after": 11101.96
+  },
+  {
+    "ticker": "IVAT",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-30T12:31:25.008445+00:00",
+    "entry_price": 62.35,
+    "entry_prob": 0.47642590496794335,
+    "exit_time": "2026-12-30T12:46:15.315020+00:00",
+    "exit_price": 61.45,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 0.25,
+    "pnl_pct": -1.44,
+    "pnl_rub": -0.9,
+    "balance_after": 11037.35
+  },
+  {
+    "ticker": "LSRG",
+    "mode": "intraday",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-30T12:16:15.781586+00:00",
+    "entry_price": 664.0,
+    "entry_prob": 0.49068395771255185,
+    "exit_time": "2026-12-30T12:46:15.315020+00:00",
+    "exit_price": 654.4,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 0.5,
+    "pnl_pct": 1.45,
+    "pnl_rub": 9.6,
+    "balance_after": 11710.95
   }
 ]
