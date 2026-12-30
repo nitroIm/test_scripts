@@ -8140,5 +8140,23 @@
     "entry_time": "2026-12-30T12:01:27.473420+00:00",
     "entry_price": 172.15,
     "entry_prob": 0.4847
+  },
+  {
+    "ticker": "LSRG",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-30T12:16:15.781586+00:00",
+    "entry_price": 664.0,
+    "entry_prob": 0.458
+  },
+  {
+    "ticker": "LSRG",
+    "mode": "intraday",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-30T12:16:15.781586+00:00",
+    "entry_price": 664.0,
+    "entry_prob": 0.4907
   }
 ]
