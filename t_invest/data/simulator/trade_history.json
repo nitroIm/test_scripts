@@ -8036,5 +8036,39 @@
     "entry_time": "2026-12-30T10:16:09.718421+00:00",
     "entry_price": 63.5,
     "entry_prob": 0.4702
+  },
+  {
+    "ticker": "ASTR",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-30T08:31:31.141586+00:00",
+    "entry_price": 169.95,
+    "entry_prob": 0.4517007938861435,
+    "exit_time": "2026-12-30T10:46:15.233084+00:00",
+    "exit_price": 174.4,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 2.25,
+    "pnl_pct": 2.62,
+    "pnl_rub": 4.45,
+    "balance_after": 11278.96
+  },
+  {
+    "ticker": "ASTR",
+    "mode": "intraday",
+    "side": "short",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-30T07:16:10.775844+00:00",
+    "entry_price": 169.7,
+    "entry_prob": 0.6466977321361255,
+    "exit_time": "2026-12-30T10:46:15.233084+00:00",
+    "exit_price": 174.4,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 3.5,
+    "pnl_pct": -2.77,
+    "pnl_rub": -4.7,
+    "balance_after": 11443.96
   }
 ]
