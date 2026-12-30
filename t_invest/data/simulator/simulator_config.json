@@ -1,20 +1,20 @@
 {
   "intraday": {
-    "min_prob": 0.59,
+    "min_prob": 0.45,
     "trail_mult": 1.5,
     "news_block": -0.5,
     "starvation_count": 0,
     "last_crush_alert": 0,
     "last_loss_alert": 0,
-    "last_model": "model_rf"
+    "last_model": "model_lgbm"
   },
   "swing": {
-    "min_prob": 0.41,
+    "min_prob": 0.45,
     "trail_mult": 1.5,
     "news_block": -0.5,
     "starvation_count": 0,
     "last_crush_alert": 0,
     "last_loss_alert": 0,
-    "last_model": "model_xgb"
+    "last_model": "model_logreg"
   }
 }
