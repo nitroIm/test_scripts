@@ -8322,5 +8322,32 @@
     "entry_time": "2026-12-30T14:16:06.365257+00:00",
     "entry_price": 648.2,
     "entry_prob": 0.475
+  },
+  {
+    "ticker": "IVAT",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-30T14:46:19.644863+00:00",
+    "entry_price": 60.55,
+    "entry_prob": 0.5895
+  },
+  {
+    "ticker": "IVAT",
+    "mode": "swing",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-30T14:46:19.644863+00:00",
+    "entry_price": 60.55,
+    "entry_prob": 0.4545
+  },
+  {
+    "ticker": "ASTR",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-30T14:46:19.644863+00:00",
+    "entry_price": 171.8,
+    "entry_prob": 0.5135
   }
 ]
