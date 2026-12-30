@@ -8358,5 +8358,39 @@
     "entry_time": "2026-12-30T15:16:03.587920+00:00",
     "entry_price": 60.9,
     "entry_prob": 0.4542
+  },
+  {
+    "ticker": "IVAT",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-30T14:46:19.644863+00:00",
+    "entry_price": 60.55,
+    "entry_prob": 0.5895417442837035,
+    "exit_time": "2026-12-30T15:31:21.910592+00:00",
+    "exit_price": 61.75,
+    "reason": "TAKE_PROFIT",
+    "duration_hours": 0.75,
+    "pnl_pct": 1.98,
+    "pnl_rub": 1.2,
+    "balance_after": 11033.83
+  },
+  {
+    "ticker": "IVAT",
+    "mode": "intraday",
+    "side": "short",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-30T15:16:03.587920+00:00",
+    "entry_price": 60.9,
+    "entry_prob": 0.4541885327709114,
+    "exit_time": "2026-12-30T15:31:21.910592+00:00",
+    "exit_price": 61.75,
+    "reason": "TRAILING_STOP",
+    "duration_hours": 0.26,
+    "pnl_pct": -1.4,
+    "pnl_rub": -0.85,
+    "balance_after": 11093.88
   }
 ]
