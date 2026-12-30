@@ -68,7 +68,7 @@
       "sl": 25.9766,
       "trailing_stop": 25.9766,
       "highest": 25.22,
-      "lowest": 25.0,
+      "lowest": 24.99,
       "exit_time": "2026-12-31T07:46:14.571560+00:00",
       "figi": "TCS00A105EX7"
     },
@@ -224,8 +224,6 @@
   },
   "cooldown": {
     "MGNT_intraday_short": "2026-12-22T16:01:20.266529+00:00",
-    "WUSH_intraday_long": "2026-12-30T07:31:34.710735+00:00",
-    "IVAT_intraday_short": "2026-12-30T07:31:34.710735+00:00",
     "IVAT_swing_short": "2026-12-30T08:01:34.710735+00:00"
   },
   "deposit_v3": true,
