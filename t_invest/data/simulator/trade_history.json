@@ -8392,5 +8392,57 @@
     "pnl_pct": -1.4,
     "pnl_rub": -0.85,
     "balance_after": 11093.88
+  },
+  {
+    "ticker": "ASTR",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-30T14:46:19.644863+00:00",
+    "entry_price": 171.8,
+    "entry_prob": 0.513461351003758,
+    "exit_time": "2026-12-31T07:01:30.822390+00:00",
+    "exit_price": 171.25,
+    "reason": "TIME_EXIT",
+    "duration_hours": 16.25,
+    "pnl_pct": -0.32,
+    "pnl_rub": -0.55,
+    "balance_after": 11143.22
+  },
+  {
+    "ticker": "ASTR",
+    "mode": "intraday",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-30T12:01:27.473420+00:00",
+    "entry_price": 172.15,
+    "entry_prob": 0.484673479181531,
+    "exit_time": "2026-12-31T07:01:30.822390+00:00",
+    "exit_price": 171.25,
+    "reason": "TIME_EXIT",
+    "duration_hours": 19.0,
+    "pnl_pct": 0.52,
+    "pnl_rub": 0.9,
+    "balance_after": 11316.27
+  },
+  {
+    "ticker": "IVAT",
+    "mode": "intraday",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-31T07:01:30.822390+00:00",
+    "entry_price": 60.55,
+    "entry_prob": "0.5093"
+  },
+  {
+    "ticker": "UWGN",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-31T07:01:30.822390+00:00",
+    "entry_price": 18.0,
+    "entry_prob": "0.4699"
   }
 ]
