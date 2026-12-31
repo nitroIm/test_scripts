@@ -8444,5 +8444,58 @@
     "entry_time": "2026-12-31T07:01:30.822390+00:00",
     "entry_price": 18.0,
     "entry_prob": "0.4699"
+  },
+  {
+    "ticker": "ASTR",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-31T07:46:22.740204+00:00",
+    "entry_price": 171.25,
+    "entry_prob": "0.584"
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-31T07:46:22.740204+00:00",
+    "entry_price": 24.96,
+    "entry_prob": "0.4599"
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "intraday",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2026-12-31T07:46:22.740204+00:00",
+    "entry_price": 24.96,
+    "entry_prob": "0.4691"
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "swing",
+    "side": "short",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-29T07:46:14.571560+00:00",
+    "entry_price": 25.22,
+    "entry_prob": 0.6377371742398493,
+    "exit_time": "2026-12-31T07:46:22.740204+00:00",
+    "exit_price": 24.96,
+    "reason": "TIME_EXIT",
+    "duration_hours": 48.0,
+    "pnl_pct": 1.03,
+    "pnl_rub": 0.26,
+    "balance_after": 10818.7
+  },
+  {
+    "ticker": "UWGN",
+    "mode": "swing",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2026-12-31T07:46:22.740204+00:00",
+    "entry_price": 18.0,
+    "entry_prob": 0.5097
   }
 ]
