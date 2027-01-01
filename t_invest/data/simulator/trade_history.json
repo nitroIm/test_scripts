@@ -8660,5 +8660,31 @@
     "pnl_pct": 0.0,
     "pnl_rub": 0.0,
     "balance_after": 11442.02
+  },
+  {
+    "ticker": "UWGN",
+    "mode": "intraday",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2027-01-01T07:16:18.500270+00:00",
+    "entry_price": 18.0,
+    "entry_prob": 0.5828
+  },
+  {
+    "ticker": "ASTR",
+    "mode": "swing",
+    "side": "long",
+    "type": "SELL",
+    "result": "WIN",
+    "entry_time": "2026-12-30T07:01:34.710735+00:00",
+    "entry_price": 171.1,
+    "entry_prob": 0.4313338257183984,
+    "exit_time": "2027-01-01T07:16:18.500270+00:00",
+    "exit_price": 171.25,
+    "reason": "TIME_EXIT",
+    "duration_hours": 48.25,
+    "pnl_pct": 0.09,
+    "pnl_rub": 0.15,
+    "balance_after": 11081.25
   }
 ]
