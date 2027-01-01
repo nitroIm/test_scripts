@@ -8748,5 +8748,22 @@
     "entry_time": "2027-01-01T08:31:22.272256+00:00",
     "entry_price": 171.25,
     "entry_prob": 0.5745
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "swing",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-31T12:16:09.779381+00:00",
+    "entry_price": 24.96,
+    "entry_prob": 0.5722722919282172,
+    "exit_time": "2027-01-01T12:31:30.176359+00:00",
+    "exit_price": 24.96,
+    "reason": "TIME_EXIT",
+    "duration_hours": 24.26,
+    "pnl_pct": 0.0,
+    "pnl_rub": 0.0,
+    "balance_after": 11330.99
   }
 ]
