@@ -9,7 +9,7 @@
     "last_model": "model_xgb"
   },
   "swing": {
-    "min_prob": 0.39,
+    "min_prob": 0.41,
     "trail_mult": 1.5,
     "news_block": -0.5,
     "starvation_count": 0,
