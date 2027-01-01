@@ -8791,5 +8791,22 @@
     "pnl_pct": 0.0,
     "pnl_rub": 0.0,
     "balance_after": 11366.52
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "intraday",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2027-01-01T07:46:15.893153+00:00",
+    "entry_price": 24.96,
+    "entry_prob": "0.48207322",
+    "exit_time": "2027-01-01T15:46:18.047989+00:00",
+    "exit_price": 24.96,
+    "reason": "TIME_EXIT",
+    "duration_hours": 8.0,
+    "pnl_pct": 0.0,
+    "pnl_rub": 0.0,
+    "balance_after": 11390.4
   }
 ]
