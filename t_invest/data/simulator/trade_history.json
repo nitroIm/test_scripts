@@ -8774,5 +8774,22 @@
     "entry_time": "2027-01-01T13:46:09.455680+00:00",
     "entry_price": 24.96,
     "entry_prob": 0.66
+  },
+  {
+    "ticker": "IVAT",
+    "mode": "swing",
+    "side": "long",
+    "type": "SELL",
+    "result": "LOSS",
+    "entry_time": "2026-12-30T14:46:19.644863+00:00",
+    "entry_price": 60.55,
+    "entry_prob": 0.45453261036230413,
+    "exit_time": "2027-01-01T15:01:25.613223+00:00",
+    "exit_price": 60.55,
+    "reason": "TIME_EXIT",
+    "duration_hours": 48.25,
+    "pnl_pct": 0.0,
+    "pnl_rub": 0.0,
+    "balance_after": 11366.52
   }
 ]
