@@ -8686,5 +8686,32 @@
     "pnl_pct": 0.09,
     "pnl_rub": 0.15,
     "balance_after": 11081.25
+  },
+  {
+    "ticker": "IVAT",
+    "mode": "intraday",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2027-01-01T07:46:15.893153+00:00",
+    "entry_price": 60.55,
+    "entry_prob": 0.5638
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "intraday",
+    "side": "long",
+    "type": "BUY",
+    "entry_time": "2027-01-01T07:46:15.893153+00:00",
+    "entry_price": 24.96,
+    "entry_prob": "0.4821"
+  },
+  {
+    "ticker": "WUSH",
+    "mode": "intraday",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2027-01-01T07:46:15.893153+00:00",
+    "entry_price": 24.96,
+    "entry_prob": 0.5123
   }
 ]
