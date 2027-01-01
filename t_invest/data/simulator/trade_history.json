@@ -8739,5 +8739,14 @@
     "entry_time": "2027-01-01T08:16:08.140165+00:00",
     "entry_price": 60.55,
     "entry_prob": "0.4997"
+  },
+  {
+    "ticker": "ASTR",
+    "mode": "intraday",
+    "side": "short",
+    "type": "BUY",
+    "entry_time": "2027-01-01T08:31:22.272256+00:00",
+    "entry_price": 171.25,
+    "entry_prob": 0.5745
   }
 ]
